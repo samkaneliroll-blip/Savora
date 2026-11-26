@@ -1,0 +1,36 @@
+/* SAVORA · Platos estrella: carrusel 3D con scroll */
+@property --accent { syntax: '<color>'; inherits: true; initial-value: #1f8a8a; }
+.estrella { --accent: #1f8a8a; --w: min(66vw, 310px); position: relative; background: #120f0c; color: #f5efe5; transition: --accent .9s ease; }
+.estrella.is-scroll { height: calc(100svh + 70svh * var(--n, 6)); }
+.est-sticky { position: relative; height: 100svh; overflow: hidden; display: grid; grid-template-rows: auto 1fr auto auto; padding: 5.5rem 1rem 1.25rem; isolation: isolate; }
+.estrella:not(.is-scroll) .est-sticky { min-height: 100svh; height: auto; }
+.est-sticky::before { content: ""; position: absolute; inset: 0; z-index: -2; background: radial-gradient(ellipse 70% 60% at 50% 52%, var(--accent), transparent 70%); opacity: .55; }
+.est-bg { position: absolute; inset: 0; z-index: -1; display: grid; place-items: center; pointer-events: none; }
+.est-bg span { font: 800 clamp(4rem, 17vw, 13rem)/1 Fraunces, serif; text-transform: uppercase; color: rgb(255 255 255 / .08); white-space: nowrap; }
+.est-bg span.swap, .est-text.swap { animation: est-in .6s ease both; }
+@keyframes est-in { from { opacity: 0; transform: translateY(18px) scale(.97); } to { opacity: 1; transform: none; } }
+.est-head { text-align: center; }
+.est-head p { margin: 0; font-size: .8rem; letter-spacing: .14em; text-transform: uppercase; opacity: .75; }
+.est-head h2 { margin: .35rem 0; font: 600 clamp(1.5rem, 4vw, 2.5rem)/1.1 Fraunces, serif; }
+.est-ring { position: relative; perspective: 1100px; transform-style: preserve-3d; touch-action: pan-y; min-height: 15rem; }
+.dish { position: absolute; left: 50%; top: 50%; width: var(--w); height: calc(var(--w) * 1.15); margin: calc(var(--w) * -.575) 0 0 calc(var(--w) / -2); padding: 0; border: 0; background: none; color: inherit; cursor: pointer; transform-style: preserve-3d; will-change: transform; }
+.dish-in { position: relative; width: 100%; height: 100%; border-radius: 1.25rem; overflow: hidden; background: #2a231c; border: 1px solid rgb(255 255 255 / .18); box-shadow: 0 30px 70px -25px color-mix(in srgb, var(--accent) 80%, transparent); transition: transform .25s ease-out; }
+.dish img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.dish-in span { position: absolute; inset: auto 0 0; padding: 2.5rem 1rem .9rem; text-align: left; font: 600 1.15rem Fraunces, serif; background: linear-gradient(transparent, rgb(0 0 0 / .78)); }
+.dish.is-active .dish-in { animation: est-float 4s ease-in-out infinite; transform: rotateY(calc(var(--tx, 0) * 12deg)) rotateX(calc(var(--ty, 0) * -10deg)); border-color: rgb(255 255 255 / .5); }
+@keyframes est-float { 50% { translate: 0 -10px; } }
+.dish:focus-visible .dish-in { outline: 3px solid #fff; outline-offset: 3px; }
+.est-info { display: grid; grid-template-columns: auto 1fr auto; gap: .75rem; align-items: center; max-width: 46rem; margin: 0 auto; width: 100%; }
+.est-text { text-align: center; }
+.est-text h3 { margin: 0 0 .25rem; font: 600 clamp(1.4rem, 3.5vw, 2rem)/1.1 Fraunces, serif; }
+.est-text p { margin: 0 auto .5rem; max-width: 36rem; opacity: .9; }
+.est-text .recipe-meta { justify-content: center; color: inherit; }
+.est-actions { display: flex; gap: .6rem; justify-content: center; flex-wrap: wrap; margin-top: .6rem; }
+.est-btn { font: inherit; font-weight: 600; padding: .65rem 1.2rem; border-radius: 999px; border: 1px solid rgb(255 255 255 / .6); background: #f5efe5; color: #1c1612; cursor: pointer; text-decoration: none; }
+.est-btn.alt { background: transparent; color: #f5efe5; }
+.est-arrow { width: 3rem; height: 3rem; border-radius: 50%; border: 1px solid rgb(255 255 255 / .4); background: rgb(255 255 255 / .08); color: inherit; font-size: 1.3rem; cursor: pointer; }
+.est-btn:focus-visible, .est-arrow:focus-visible, .est-dot:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+.est-dots { display: flex; justify-content: center; gap: .5rem; margin-top: .9rem; }
+.est-dot { width: .8rem; height: .8rem; padding: 0; border-radius: 50%; border: 1px solid #f5efe5; background: transparent; cursor: pointer; transition: transform .3s, background .3s; }
+.est-dot[aria-current="true"] { background: #f5efe5; transform: scale(1.35); }
+@media (prefers-reduced-motion: reduce) { .dish.is-active .dish-in, .est-bg span.swap, .est-text.swap { animation: none; } .estrella { transition: none; } }

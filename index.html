@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sabores del Perú para todos los sentidos. Descubre recetas tradicionales, ideas de SAVORA Vital y cocina paso a paso.">
+  <meta name="theme-color" content="#87977A">
+  <title>SAVORA | Cocina peruana para todos los sentidos</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='13' fill='%2340523b'/%3E%3Cpath d='M11 34c9-4 13-12 16-19m-6 10C13 25 11 19 12 14c7 1 11 5 9 11Zm4-5c0-8 5-11 12-12-1 8-5 13-12 12Zm-6 9c7-5 13-4 17 0-6 5-12 6-17 0Z' fill='none' stroke='%23f5efe5' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4" defer></script>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="showcase.css">
+  <link rel="stylesheet" href="savi.css">
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" class="sr-only" aria-hidden="true" focusable="false">
+    <symbol id="i-logo" viewBox="0 0 24 24"><path d="M3 21c5-3 8-7 10-13m-3 6c-5 0-7-4-6-7 4 0 7 3 6 7Zm3-3c0-5 4-8 9-9-1 5-4 9-9 9Zm-4 6c4-3 8-3 11 0-4 3-8 3-11 0Z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.7" cy="10.7" r="6.25"/><path d="m15.2 15.2 4 4"/></symbol>
+    <symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M6.5 20V5a1.5 1.5 0 0 1 1.5-1.5h8A1.5 1.5 0 0 1 17.5 5v15L12 16.5Z"/></symbol>
+    <symbol id="i-access" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><circle cx="12" cy="7.4" r=".85"/><path d="M7.7 10.2h8.6M12 10.2v3.2m0-.2-2.8 3.9m2.8-3.9 2.8 3.9"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-volume" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4Zm12-.5a5 5 0 0 1 0 7m2.2-9.3a8 8 0 0 1 0 11.6"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-people" viewBox="0 0 24 24"><circle cx="10" cy="8" r="3"/><path d="M4 19v-1a4.5 4.5 0 0 1 4.5-4.5h3A4.5 4.5 0 0 1 16 18v1m.2-14a3 3 0 0 1 0 6M20 19v-1a4.5 4.5 0 0 0-2.5-4"/></symbol>
+    <symbol id="i-level" viewBox="0 0 24 24"><path d="M5 19v-4m7 4v-8m7 8V5"/></symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M6 11.5a6 6 0 0 0 12 0M12 17.5V21m-3 0h6"/></symbol>
+    <symbol id="i-stop" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/></symbol>
+    <symbol id="i-plate" viewBox="0 0 24 24"><path d="M3 18h18M4.5 16a7.5 7.5 0 0 1 15 0M12 8V6m-1.5 0h3"/></symbol>
+    <symbol id="i-cup" viewBox="0 0 24 24"><path d="M5 10h12v4a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4Zm12 1h1.5a2 2 0 0 1 0 4H17M3 21h17M8 3l1 2-1 2m5-4 1 2-1 2"/></symbol>
+    <symbol id="i-cake" viewBox="0 0 24 24"><path d="M4 21h16v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2Zm0-6c2-2 3 2 5 0s3 2 5 0 3 2 6 0M12 11V7m0-4s-2 2-2 3a2 2 0 0 0 4 0c0-1-2-3-2-3Z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+  </svg>
+
+  <a class="skip" href="#contenido">Saltar al contenido principal</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="#inicio" class="brand" aria-label="SAVORA, inicio"><span class="brand-mark"><svg class="icon" aria-hidden="true"><use href="#i-logo"/></svg></span><span class="brand-type">SAVORA</span></a>
+      <button class="btn btn-icon menu-trigger" id="menu-boton" type="button" aria-label="Abrir men&uacute;" aria-controls="menu" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg></button>
+      <nav class="site-nav" id="menu" aria-label="Navegaci&oacute;n principal">
+        <a href="#inicio" aria-current="location">Inicio</a>
+        <a href="#recetas">Recetas</a>
+        <a href="#vital">SAVORA Vital</a>
+        <a href="#peru">Descubre el Per&uacute;</a>
+        <a href="#asistente">Asistente</a>
+        <a href="#planificador">Planificador</a>
+        <a class="mobile-favorites" href="#favoritos">Mis favoritos</a>
+      </nav>
+      <div class="header-actions">
+        <a href="#favoritos" class="btn btn-icon header-favorite" aria-label="Ir a mis favoritos" title="Mis favoritos"><svg class="icon" aria-hidden="true"><use href="#i-bookmark"/></svg></a>
+        <button class="btn access-trigger" id="ajustes-abrir" type="button" aria-haspopup="dialog" aria-label="Accesibilidad" title="Accesibilidad"><svg class="icon" aria-hidden="true"><use href="#i-access"/></svg><span>Accesibilidad</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+    <section class="hero" id="inicio" aria-labelledby="titulo-inicio">
+      <img class="hero-photo" src="https://images.pexels.com/photos/30766462/pexels-photo-30766462.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;w=1920&amp;h=1080" alt="Ceviche peruano con choclo y camote sobre un plato de cer&aacute;mica azul" width="1920" height="1080" fetchpriority="high">
+      <div class="wrap hero-content">
+        <p class="kicker">Una experiencia para todos los sentidos</p>
+        <p class="hero-name">SAVORA</p>
+        <h1 id="titulo-inicio" tabindex="-1">Descubre el Per&uacute;<br>a trav&eacute;s de <em>sus sabores</em></h1>
+        <p class="hero-desc">Explora recetas deliciosas, saludables y tradicionales, preparadas para disfrutar con todos los sentidos.</p>
+        <div class="controls">
+          <a href="#recetas" class="btn hero-main">Explorar recetas <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <button class="btn hero-other" id="bienvenida" type="button"><svg class="icon" aria-hidden="true"><use href="#i-volume"/></svg><span>Escuchar bienvenida</span></button>
+        </div>
+        <p id="estado-bienvenida" class="status-copy" role="status" style="color: inherit" hidden></p>
+      </div>
+    </section>
+
+    <section class="estrella" id="estrella" aria-labelledby="titulo-estrella">
+      <div class="est-sticky">
+        <div class="est-bg" aria-hidden="true"><span id="estrella-palabra"></span></div>
+        <header class="est-head"><p>Platos estrella</p><h2 id="titulo-estrella">Elige un plato y siente su sabor</h2><p>Baja con el scroll, arrastra o usa las flechas</p></header>
+        <div class="est-ring" id="estrella-anillo" role="group" aria-roledescription="carrusel" aria-label="Platos estrella"></div>
+        <div class="est-info">
+          <button class="est-arrow" id="est-prev" type="button" aria-label="Plato anterior">&larr;</button>
+          <div class="est-text" id="est-text"><h3 id="est-nombre"></h3><p id="est-desc"></p><div class="recipe-meta" id="est-meta"></div>
+            <div class="est-actions"><button class="est-btn" id="est-abrir" type="button" aria-haspopup="dialog">Ver receta</button><a class="est-btn alt" href="#recetas">Ver todas las recetas</a></div></div>
+          <button class="est-arrow" id="est-next" type="button" aria-label="Plato siguiente">&rarr;</button>
+        </div>
+        <div class="est-dots" id="est-dots" role="group" aria-label="Elegir plato"></div>
+        <p class="sr-only" id="est-live" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="section catalog" id="recetas" aria-labelledby="titulo-recetas">
+      <div class="wrap">
+        <div class="catalog-head">
+          <div><p class="kicker">El recetario</p><h2 class="section-title" id="titulo-recetas" tabindex="-1">&iquest;Qu&eacute; cocinamos hoy?</h2><p class="intro">Cl&aacute;sicos peruanos y nuevas ideas para tu mesa.</p></div>
+          <form id="busqueda" class="search-fields" role="search" aria-label="Buscar en el recetario">
+            <div class="search-box">
+              <label for="buscar" class="sr-only">Buscar por nombre, ingrediente o categor&iacute;a</label>
+              <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+              <input class="field" id="buscar" name="buscar" type="search" placeholder="Busca un plato o ingrediente" autocomplete="off">
+            </div>
+            <label for="orden" class="sr-only">Ordenar recetas</label>
+            <select id="orden" class="field" name="orden"><option value="destacadas">Destacadas</option><option value="nombre">Por nombre</option><option value="tiempo">Menor tiempo</option><option value="dificultad">Menor dificultad</option></select>
+          </form>
+        </div>
+        <div class="filters" id="categorias" role="group" aria-label="Filtrar por categor&iacute;a">
+          <button class="btn filter" type="button" data-filter="todas" aria-pressed="true">Todas</button>
+          <button class="btn filter" type="button" data-filter="desayunos" aria-pressed="false">Desayunos</button>
+          <button class="btn filter" type="button" data-filter="almuerzos" aria-pressed="false">Almuerzos</button>
+          <button class="btn filter" type="button" data-filter="cenas" aria-pressed="false">Cenas</button>
+          <button class="btn filter" type="button" data-filter="saludables" aria-pressed="false">Saludables</button>
+          <button class="btn filter" type="button" data-filter="peruana" aria-pressed="false">Comida peruana</button>
+          <button class="btn filter" type="button" data-filter="postres" aria-pressed="false">Postres</button>
+          <button class="btn filter" type="button" data-filter="bebidas" aria-pressed="false">Bebidas</button>
+          <button class="btn filter" type="button" data-filter="snacks" aria-pressed="false">Snacks</button>
+        </div>
+        <div class="result-row"><p id="resultados-estado" role="status" aria-live="polite" aria-atomic="true"></p><button class="btn btn-link" id="limpiar-filtros" type="button" hidden>Quitar filtros</button></div>
+        <div id="resultados" class="recipe-grid"></div>
+        <p id="sin-resultados" class="notice" hidden>Prueba otro ingrediente, una palabra m&aacute;s corta o quita los filtros.</p>
+        <div class="more-row"><button class="btn btn-outline" id="mas-recetas" type="button" hidden>Ver m&aacute;s recetas <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></button></div>
+        <noscript><p class="notice">Activa JavaScript para consultar las fichas, buscar platos y abrir las herramientas de SAVORA.</p></noscript>
+      </div>
+    </section>
+
+    <section class="section vital" id="vital" aria-labelledby="titulo-vital">
+      <div class="wrap vital-inner reveal">
+        <div><p class="kicker" aria-hidden="true">SAVORA Vital</p><h2 class="section-title" id="titulo-vital"><span class="sr-only">SAVORA VITAL: </span>Comer rico tambi&eacute;n <em>es cuidarse</em></h2><p class="intro">Desayunos, almuerzos, cenas ligeras y snacks con ingredientes sencillos. Encuentra variantes para cocinar con lo que ya tienes.</p><a href="#recetas" class="btn btn-primary" data-jump-filter="saludables">Explorar recetas saludables <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+        <figure class="media"><div class="media-fallback" hidden><svg class="icon" aria-hidden="true"><use href="#i-plate"/></svg><span>Fotograf&iacute;a no disponible</span></div><img src="https://images.pexels.com/photos/7655880/pexels-photo-7655880.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;w=1200&amp;h=960" alt="Taz&oacute;n de avena con pl&aacute;tano, ar&aacute;ndanos y nueces" width="1200" height="960" loading="lazy"></figure>
+      </div>
+    </section>
+
+    <section class="pair" aria-label="Postres y bebidas">
+      <div class="wrap pair-inner">
+        <a href="#recetas" class="pair-link" data-jump-filter="postres"><svg class="icon" aria-hidden="true"><use href="#i-cake"/></svg><div><h2>Postres y antojitos</h2><p>Un final dulce, desde la mazamorra hasta los alfajores.</p></div><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a href="#recetas" class="pair-link" data-jump-filter="bebidas"><svg class="icon" aria-hidden="true"><use href="#i-cup"/></svg><div><h2>Bebidas y jugos naturales</h2><p>Chicha morada, emoliente y refrescos hechos en casa.</p></div><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+    </section>
+
+    <section class="section regions" id="peru" aria-labelledby="titulo-peru">
+      <div class="wrap reveal">
+        <p class="kicker">Territorio y tradici&oacute;n</p><h2 class="section-title" id="titulo-peru">Descubre el Per&uacute;</h2><p class="intro">Viaja del Pac&iacute;fico a la Amazon&iacute;a a trav&eacute;s de tres cocinas con identidades propias.</p>
+        <div class="regions-grid">
+          <article class="region">
+            <figure class="media"><div class="media-fallback" hidden><svg class="icon" aria-hidden="true"><use href="#i-plate"/></svg><span>Fotograf&iacute;a no disponible</span></div><img src="https://images.pexels.com/photos/31495670/pexels-photo-31495670.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;w=800&amp;h=500" alt="Ceviche de mariscos con crocante de pl&aacute;tano sobre una mesa de madera" width="800" height="500" loading="lazy"></figure>
+            <div class="region-copy"><h3>Costa</h3><p>Del mar y de las cocinas criollas llegan el ceviche, la causa lime&ntilde;a, el arroz con mariscos y los anticuchos.</p><a href="#recetas" class="btn btn-link" data-region="costa">Recetas de la costa <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+          </article>
+          <article class="region">
+            <figure class="media"><div class="media-fallback" hidden><svg class="icon" aria-hidden="true"><use href="#i-plate"/></svg><span>Fotograf&iacute;a no disponible</span></div><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/PachaComer.jpg/500px-PachaComer.jpg" alt="Alimentos de una pachamanca andina reci&eacute;n servida" width="800" height="500" loading="lazy"></figure>
+            <div class="region-copy"><h3>Sierra</h3><p>Los tub&eacute;rculos, los aj&iacute;es y los granos andinos t&iacute;picos se comparten en la pachamanca, el rocoto relleno, la papa a la huanca&iacute;na y el cuy chactado.</p><a href="#recetas" class="btn btn-link" data-region="sierra">Recetas de la sierra <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+          </article>
+          <article class="region">
+            <figure class="media"><div class="media-fallback" hidden><svg class="icon" aria-hidden="true"><use href="#i-plate"/></svg><span>Fotograf&iacute;a no disponible</span></div><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Juane_3260409.JPG/500px-Juane_3260409.JPG" alt="Juane amaz&oacute;nico servido con su envoltura de hojas" width="800" height="500" loading="lazy"></figure>
+            <div class="region-copy"><h3>Selva</h3><p>En la Amazon&iacute;a, el pl&aacute;tano, la yuca y las hojas de bijao dan car&aacute;cter al juane, el tacacho con cecina, el inchicapi y la patarashca.</p><a href="#recetas" class="btn btn-link" data-region="selva">Recetas de la selva <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section assistant" id="asistente" aria-labelledby="titulo-asistente">
+      <div class="wrap assistant-layout reveal">
+        <div>
+          <span class="assistant-mark"><svg class="icon" aria-hidden="true"><use href="#i-mic"/></svg></span>
+          <p class="kicker">Tu compa&ntilde;&iacute;a en la cocina</p><h2 class="section-title" id="titulo-asistente">SAVORA te escucha</h2>
+          <p class="intro">Preg&uacute;ntame por un plato, dime qu&eacute; tienes en casa o p&iacute;deme que te gu&iacute;e paso a paso.</p>
+          <button type="button" class="btn btn-primary mic-btn" id="hablar" aria-pressed="false" aria-describedby="mic-nota"><svg class="icon" aria-hidden="true"><use href="#i-mic"/></svg><span>Hablar con SAVORA</span></button>
+          <p class="status-copy" id="mic-nota">El micr&oacute;fono solo se activa cuando lo pides. El navegador puede procesar la voz en l&iacute;nea; siempre puedes escribir.</p>
+          <p class="status-copy" id="asistente-estado" role="status" aria-live="polite"></p>
+        </div>
+        <div class="chat">
+          <h3 id="chat-titulo">Conversemos</h3>
+          <div class="transcript" id="chat" role="log" aria-live="polite" aria-relevant="additions" aria-labelledby="chat-titulo" tabindex="0">
+            <div class="chat-msg"><strong>SAVORA</strong><p>&iexcl;Hola! Prueba con &laquo;&iquest;Qu&eacute; puedo cocinar con pollo y arroz?&raquo; o &laquo;Quiero preparar una causa lime&ntilde;a&raquo;.</p></div>
+          </div>
+          <form class="chat-form" id="chat-form">
+            <label class="sr-only" for="pregunta">Escribe tu pregunta aqu&iacute;</label><input class="field" id="pregunta" type="text" placeholder="Escribe tu pregunta aqu&iacute;" maxlength="260" required autocomplete="off"><button class="btn btn-primary" type="submit">Enviar <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          </form>
+          <div class="controls chat-tools"><button id="respuesta-oir" class="btn btn-outline" type="button" disabled><svg class="icon" aria-hidden="true"><use href="#i-volume"/></svg>Escuchar respuesta</button><button id="respuesta-parar" class="btn btn-outline" type="button" disabled><svg class="icon" aria-hidden="true"><use href="#i-stop"/></svg>Detener voz</button></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="consejos" aria-labelledby="titulo-consejos">
+      <div class="wrap tips-layout reveal">
+        <div><p class="kicker">Antes de empezar</p><h2 class="section-title" id="titulo-consejos">Consejos de cocina</h2><p class="intro">Organiza tu espacio y confirma los puntos de cocci&oacute;n con medidas, tiempos y temperatura.</p></div>
+        <div class="tips-list">
+          <details><summary>Organiza los ingredientes <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></summary><p>Lee primero la receta. Divide los ingredientes en recipientes peque&ntilde;os, siempre en el orden de uso. Puedes etiquetarlos con relieve o clips distintos; coloca todo en una bandeja lejos del borde.</p></details>
+          <details><summary>Conserva los alimentos <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></summary><p>Refrigera a 4 &deg;C o menos. Guarda lo cocido en recipientes poco profundos dentro de dos horas (una hora si hace m&aacute;s de 32 &deg;C). Etiqueta con la fecha, consume las sobras refrigeradas en tres a cuatro d&iacute;as o cong&eacute;lalas, y recalienta a 74 &deg;C.</p></details>
+          <details><summary>Practica t&eacute;cnicas b&aacute;sicas <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></summary><p>Para un hervor suave, ajusta el fuego y confirma con el sonido de burbujas constantes sin acercar el rostro al vapor. Usa tapa, temporizador audible y superficie estable. Apaga la hornilla antes de retirar la olla.</p></details>
+          <details><summary>Mide con precisi&oacute;n <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></summary><p>Usa una balanza con voz o tazas y cucharas medidoras con marcas t&aacute;ctiles. Para l&iacute;quidos, coloca la taza dentro de una bandeja y usa un medidor de nivel que emita sonido. No midas sosteniendo el recipiente encima de la cocina.</p></details>
+          <details><summary>Cuida la higiene alimentaria <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></summary><p>L&aacute;vate las manos con agua y jab&oacute;n durante 20 segundos. Separa las tablas y pinzas de carnes crudas de las de alimentos listos. Lava frutas y verduras con agua potable y no enjuagues el pollo crudo para evitar salpicaduras.</p></details>
+          <details><summary>Trabaja con calor y utensilios de forma segura <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></summary><p>Fija la tabla con una base antideslizante y usa ingredientes precortados si te resultan m&aacute;s c&oacute;modos. Asegura los mangos hacia adentro, usa manoplas secas y planifica d&oacute;nde apoyar cada recipiente. Para fre&iacute;r, usa una olla estable que no pase de un tercio de aceite, agrega piezas secas con pinzas largas y no dejes el fuego solo. Nunca eches agua al aceite caliente.</p></details>
+          <details><summary>Comprueba la textura y el punto <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></summary><p>Retira una muestra de verduras con un utensilio y deja que se temple antes de verificar la textura. Para carnes, no te gu&iacute;es solo por color o jugos. Mide con un term&oacute;metro de lectura audible en la parte m&aacute;s gruesa: 74 &deg;C para aves, 71 &deg;C para carne molida y preparaciones con huevo, 63 &deg;C para pescado y bistec entero (con tres minutos de reposo para el bistec).</p></details>
+          <a class="tips-source" href="https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures" rel="noopener">Tabla de temperaturas de FoodSafety.gov (en ingl&eacute;s)</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section planning" id="planificador" aria-labelledby="titulo-plan">
+      <div class="wrap reveal">
+        <p class="kicker">Organiza tu mesa</p><h2 class="section-title" id="titulo-plan">Planificador semanal</h2><p class="intro">Elige un plato para cada d&iacute;a y re&uacute;ne sus ingredientes. Tu men&uacute; se guarda en este navegador cuando el almacenamiento est&aacute; disponible.</p>
+        <div class="plan-tools">
+          <form id="plan-dias" class="plan-days" aria-label="Platos de la semana"></form>
+          <div class="shopping"><h3 id="lista-titulo">Lista de compras</h3><p class="status-copy" id="lista-estado" role="status" aria-live="polite">Elige al menos una receta para empezar.</p>
+            <div class="controls"><button id="lista-generar" type="button" class="btn btn-primary">Generar lista</button><button id="lista-escuchar" type="button" class="btn btn-outline" disabled><svg class="icon" aria-hidden="true"><use href="#i-volume"/></svg>Escuchar lista</button><button id="lista-parar" type="button" class="btn btn-outline" hidden>Detener lectura</button></div>
+            <ul class="shopping-list" id="lista-compras" aria-labelledby="lista-titulo" hidden></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="fav-section" id="favoritos" aria-labelledby="titulo-favoritos">
+      <div class="wrap"><p class="kicker">Tu colecci&oacute;n</p><h2 class="section-title" id="titulo-favoritos" tabindex="-1">Mis favoritos</h2><p id="favoritos-mensaje" class="intro">Guarda las recetas que quieras volver a preparar con el icono de marcador.</p><ul class="favorite-list" id="favoritos-lista"></ul></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-main">
+        <div><a href="#inicio" class="brand" aria-label="SAVORA, inicio"><span class="brand-mark"><svg class="icon" aria-hidden="true"><use href="#i-logo"/></svg></span><span class="brand-type">SAVORA</span></a><p>Una experiencia para todos los sentidos.</p></div>
+        <div><h2>Explora</h2><nav class="footer-nav" aria-label="Navegaci&oacute;n del pie"><a href="#recetas">Recetas</a><a href="#vital">Vital</a><a href="#peru">Regiones</a><a href="#asistente">Asistente</a><a href="#consejos">Consejos</a><a href="#planificador">Men&uacute; semanal</a></nav></div>
+        <div><h2>Hay sitio en la mesa</h2><p>SAVORA re&uacute;ne recetas peruanas para aprender y cocinar a tu manera, con instrucciones escritas y narraci&oacute;n opcional.</p></div>
+      </div>
+      <details class="credits"><summary>Fotograf&iacute;as y referencias</summary><p>Portada, costa y fotograf&iacute;as peruanas de Nano Erdozain y taz&oacute;n de Vital de Cup of Couple, en <a href="https://www.pexels.com/license/">Pexels</a>. Fotograf&iacute;as de <a href="https://commons.wikimedia.org/wiki/File:PachaComer.jpg">Sierra</a> y <a href="https://commons.wikimedia.org/wiki/File:Juane_3260409.JPG">Selva</a> en Wikimedia Commons. Cada ficha con fotograf&iacute;a enlaza a su fuente. Algunas im&aacute;genes muestran variantes del plato o sus ingredientes.</p><p>Las estimaciones nutricionales indicadas se basan en valores gen&eacute;ricos de <a href="https://fdc.nal.usda.gov/">USDA FoodData Central</a> y var&iacute;an seg&uacute;n los productos y porciones. No son recomendaciones m&eacute;dicas.</p></details>
+      <div class="footer-end"><small>&copy; SAVORA. Derechos reservados.</small><p>La gastronom&iacute;a se disfruta con todos los sentidos.</p></div>
+    </div>
+  </footer>
+
+  <dialog id="detalle-receta" class="modal" aria-labelledby="detalle-titulo" aria-describedby="detalle-descripcion">
+    <div class="modal-inner">
+      <div class="modal-bar"><div><p class="kicker" id="detalle-categoria"></p><h2 id="detalle-titulo" tabindex="-1"></h2></div><button type="button" class="btn btn-icon close-modal" data-close="detalle-receta" aria-label="Cerrar receta"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+      <p id="detalle-descripcion" class="modal-desc"></p>
+      <div class="recipe-meta" id="detalle-meta"></div>
+      <div id="detalle-foto"></div>
+      <div class="controls">
+        <button id="escuchar-receta" class="btn btn-primary" type="button"><svg class="icon" aria-hidden="true"><use href="#i-volume"/></svg>Escuchar receta</button>
+        <button id="abrir-guia" class="btn btn-outline" type="button" aria-controls="guia" aria-expanded="false">Cocina con SAVORA</button>
+        <button id="detalle-guardar" class="btn btn-outline" type="button" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-bookmark"/></svg>Favorito</button>
+      </div>
+      <p id="detalle-estado" class="status-copy" role="status" aria-live="polite"></p>
+      <section class="voice-guide" id="guia" aria-labelledby="guia-titulo" hidden>
+        <h3 id="guia-titulo" tabindex="-1">Cocina con SAVORA</h3>
+        <p class="status-copy">Escucha los ingredientes y comienza la preparaci&oacute;n cuando est&eacute;s listo.</p>
+        <p class="guide-current" id="guia-paso" role="status" aria-live="polite" aria-atomic="true"></p>
+        <div class="controls" role="group" aria-label="Instrucciones">
+          <button class="btn btn-outline" type="button" data-guide="ingredientes">Leer ingredientes</button>
+          <button class="btn btn-primary" type="button" data-guide="comenzar">Comenzar preparaci&oacute;n</button>
+          <button class="btn btn-outline" type="button" data-guide="anterior">Paso anterior</button>
+          <button class="btn btn-outline" type="button" data-guide="repetir">Repetir instrucci&oacute;n</button>
+          <button class="btn btn-outline" type="button" data-guide="siguiente">Paso siguiente</button>
+        </div>
+        <div class="controls" role="group" aria-label="Controles de la narraci&oacute;n">
+          <button class="btn btn-outline" type="button" data-voice="pausa">Pausar</button><button class="btn btn-outline" type="button" data-voice="continuar">Reanudar</button><button class="btn btn-outline" type="button" data-guide="detener">Detener receta</button><button class="btn btn-outline mic-btn" id="guia-hablar" type="button" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-mic"/></svg><span>Hablar</span></button>
+        </div>
+        <form class="command-form" id="guia-form"><label class="sr-only" for="guia-comando">Escribe un comando de cocina</label><input class="field" id="guia-comando" placeholder="Escribe un comando, por ejemplo: siguiente" maxlength="120" required><button class="btn btn-outline" type="submit">Enviar comando</button></form>
+        <p id="guia-estado" class="status-copy" role="status" aria-live="polite"></p>
+      </section>
+      <div class="detail-columns"><section aria-labelledby="detalle-ing-titulo"><h3 id="detalle-ing-titulo">Ingredientes</h3><ul id="detalle-ingredientes"></ul></section><section aria-labelledby="detalle-prep-titulo"><h3 id="detalle-prep-titulo">Preparaci&oacute;n</h3><ol id="detalle-pasos"></ol></section></div>
+      <section class="detail-extra" aria-labelledby="detalle-consejos-titulo"><h3 id="detalle-consejos-titulo">Consejo de cocina</h3><p id="detalle-consejo"></p><p id="detalle-alternativa" hidden></p></section>
+      <section class="detail-extra" id="detalle-nutricion" aria-labelledby="detalle-nutri-titulo" hidden><h3 id="detalle-nutri-titulo">Nutrici&oacute;n por porci&oacute;n</h3><p id="detalle-nutri-texto"></p><p class="status-copy">Estimaci&oacute;n a partir de valores gen&eacute;ricos de <a href="https://fdc.nal.usda.gov/">USDA FoodData Central</a>. Puede variar seg&uacute;n productos y cantidades.</p></section>
+      <p class="photo-credit" id="detalle-credito" hidden></p>
+    </div>
+  </dialog>
+
+  <dialog id="ajustes" class="modal settings" aria-labelledby="ajustes-titulo">
+    <div class="modal-inner">
+      <div class="modal-bar"><h2 id="ajustes-titulo" tabindex="-1">Accesibilidad</h2><button type="button" class="btn btn-icon close-modal" data-close="ajustes" aria-label="Cerrar accesibilidad"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+      <p class="modal-desc">Ajusta la lectura y la apariencia a tu manera.</p>
+      <fieldset><legend>Tama&ntilde;o de letra</legend><div class="controls"><button class="btn btn-outline" id="letra-menos" type="button" aria-label="Disminuir tama&ntilde;o de letra">A&minus;</button><output id="letra-valor" aria-live="polite">100%</output><button class="btn btn-outline" id="letra-mas" type="button" aria-label="Aumentar tama&ntilde;o de letra">A+</button></div></fieldset>
+      <fieldset><legend>Apariencia</legend><div class="controls"><button class="btn btn-outline" id="tema-oscuro" type="button" aria-pressed="false">Modo oscuro</button><button class="btn btn-outline" id="tema-contraste" type="button" aria-pressed="false">Alto contraste</button><button class="btn btn-outline" id="botones-grandes" type="button" aria-pressed="false">Botones grandes</button></div></fieldset>
+      <fieldset><legend>Lectura por voz</legend><div class="rate"><label for="velocidad">Velocidad de lectura</label><input type="range" id="velocidad" min="0.65" max="1.25" step=".05" value=".9"><output for="velocidad" id="velocidad-valor">0,9&times;</output></div><div class="controls"><button class="btn btn-outline" id="leer-seccion" type="button"><svg class="icon" aria-hidden="true"><use href="#i-volume"/></svg>Leer secci&oacute;n actual</button><button class="btn btn-outline" data-voice="pausa" type="button">Pausar</button><button class="btn btn-outline" data-voice="continuar" type="button">Reanudar</button><button class="btn btn-outline" data-voice="repetir" type="button">Repetir</button><button class="btn btn-outline" data-voice="detener" type="button">Detener</button></div></fieldset>
+      <p id="ajustes-estado" class="status-copy" role="status" aria-live="polite"></p><button class="btn btn-link reset" id="ajustes-restablecer" type="button">Restablecer ajustes</button>
+    </div>
+  </dialog>
+  <p class="sr-only" id="mensaje-global" role="status" aria-live="polite" aria-atomic="true"></p>
+
+  <script type="text/plain" id="recetario-datos">
+@ceviche|Ceviche peruano|t|a|costa|30|4|f|0|Pescado blanco, limón y cebolla morada con el dulzor del camote y el toque fresco del culantro.
+500 g=pescado blanco;8 unidades=limón;1 unidad=cebolla morada;1 unidad=ají limo;4 ramas=culantro;2 unidades=camote;1 taza=choclo cocido;0.5 cucharadita=sal
+Cocina los camotes en agua de 20 a 25 minutos, hasta que un tenedor entre sin resistencia. Déjalos templar y pélalos. | Corta el pescado bien frío en cubos de dos centímetros sobre una tabla limpia. Corta la cebolla fina y enjuágala con agua fría. | Exprime los limones sin aplastar la cáscara, mezcla el jugo con sal, ají y culantro picados y añade el pescado y la cebolla. | Mezcla por dos minutos y sirve de inmediato con el camote y el choclo.
+Usa pescado de un proveedor confiable, apto para consumo crudo y mantenido frío. El limón no lo vuelve seguro; para una opción de menor riesgo, cocina el pescado a 63 °C, enfríalo y luego alíñalo. La opción cocida es preferible durante el embarazo y para quienes tienen mayor riesgo por alimentos crudos.
+
+@lomo-saltado|Lomo saltado|t|a|costa|35|4|m|0|Tiras de res salteadas con tomate, cebolla y sillao, servidas con papas y arroz.
+500 g=lomo de res;450 g=papa;1 unidad=cebolla morada;2 unidades=tomate;2 cucharadas=sillao;1 cucharada=vinagre de vino;2 cucharadas=aceite;4 ramas=culantro;2 tazas=arroz cocido
+Precalienta a 220 °C. Seca los bastones de papa, mézclalos con la mitad del aceite y hornea unos 25 minutos, dando vuelta con pinzas y manoplas. | Corta el lomo en tiras y la cebolla y el tomate en gajos. Mezcla el sillao y el vinagre aparte. | Usa una sartén estable y cocina la carne a fuego medio alto en tandas, hasta que llegue a 63 °C. Retírala y déjala reposar tres minutos. | Saltea la cebolla dos minutos, añade el tomate y la salsa por un minuto. Incorpora la carne, el culantro y sirve con papas y arroz.
+Hornea las papas mientras alistas el saltado. No hace falta flamear; seca la carne y mantén las mangas lejos de la hornilla.
+
+@aji-de-gallina|Ají de gallina|t|a|costa|50|4|m|0|Hebras de pollo en una salsa sedosa de ají amarillo, pan y leche, con huevo y aceitunas.
+500 g=pechuga de pollo;2 tazas=caldo de pollo;1 unidad=cebolla;2 dientes=ajo;3 cucharadas=pasta de ají amarillo;3 rebanadas=pan;200 ml=leche evaporada;30 g=nueces;40 g=queso parmesano;1 cucharada=aceite;4 unidades=papa;2 unidades=huevo;8 unidades=aceituna negra
+Hierve suavemente el pollo en caldo hasta que alcance 74 °C. Retíralo, deshiláchalo cuando se temple y reserva el caldo. | Cuece las papas hasta que cedan al tenedor y los huevos unos diez minutos. Remoja el pan en la leche cinco minutos. | Sofríe cebolla y ajo picados con el ají. Licúa el pan y las nueces con el caldo ya tibio, mezcla con el aderezo y remueve a fuego bajo hasta que espese. | Añade el pollo y el queso. Sirve sobre las papas peladas y acompaña con las mitades de huevo y las aceitunas.
+Incorpora el caldo poco a poco: la salsa está lista cuando cubre el dorso de una cuchara. Contiene nueces y lácteos.
+
+@arroz-con-pollo|Arroz con pollo|t|a|costa|55|4|m|1|Arroz perfumado con culantro, arvejas y pimiento, con presas de pollo jugosas.
+4 unidades=muslo de pollo;2 tazas=arroz;1 taza=culantro;3 tazas=caldo de pollo;1 unidad=cebolla;2 dientes=ajo;1 taza=arvejas;1 unidad=pimiento rojo;2 cucharadas=aceite;0.5 cucharadita=sal
+Licúa el culantro lavado con media taza del caldo. Pica la cebolla, el ajo y el pimiento sobre una tabla firme. | Seca las presas y dóralas con una cucharada de aceite en una olla estable. Retira el pollo a un plato reservado para la carne no cocida. | Añade el resto del aceite y sofríe cebolla, ajo y pimiento cinco minutos. Incorpora la mezcla de culantro, caldo, arroz, arvejas y sal. | Devuelve el pollo a la olla, tapa y cocina a fuego bajo de 20 a 25 minutos, hasta que el arroz esté tierno y el pollo marque 74 °C. Reposa cinco minutos antes de servir.
+Usa un temporizador y deja la tapa puesta durante la mayor parte de la cocción para conservar el vapor.
+
+@causa-limena|Causa limeña|t|a|costa|50|4|m|1|Capas de papa amarilla al limón con palta y un relleno cremoso de pollo.
+700 g=papa amarilla;2 cucharadas=pasta de ají amarillo;3 unidades=limón;1 cucharada=aceite;250 g=pollo cocido;3 cucharadas=mayonesa;1 unidad=palta;0.5 cucharadita=sal
+Hierve las papas hasta que cedan al tenedor, escúrrelas con cuidado y pélalas cuando se puedan manipular. Prensa hasta lograr un puré uniforme. | Amasa el puré con el aceite, la pasta de ají, la sal y el jugo de dos limones. Mezcla el pollo deshilachado con la mayonesa y corta la palta; rocíala con el limón restante. | Presiona la mitad de la papa en una fuente pequeña, reparte la palta y el pollo, y cubre con el resto de la papa. | Refrigera al menos 15 minutos para asentar las capas antes de servir.
+Arma la causa en un molde frío y consérvala refrigerada hasta llevarla a la mesa.
+
+@papa-a-la-huancaina|Papa a la huancaína|t|a|sierra|35|4|f|1|Papas tiernas con crema de ají amarillo y queso fresco, huevo y aceitunas negras.
+600 g=papa;180 g=queso fresco;3 cucharadas=pasta de ají amarillo;160 ml=leche evaporada;4 unidades=galleta de soda;1 cucharada=aceite;2 unidades=huevo;8 unidades=aceituna negra;4 hojas=lechuga
+Cuece las papas en agua entre 18 y 25 minutos, hasta que un tenedor las atraviese. Hierve los huevos unos diez minutos. | Licúa el queso, el ají, la leche, las galletas y el aceite hasta que no queden grumos. Si está muy espesa, agrega agua potable de a cucharadas. | Pela las papas y los huevos cuando estén templados, y corta las papas en rodajas. | Dispón sobre la lechuga lavada, cubre con salsa y agrega huevo y aceitunas.
+Reserva una parte de la leche y añádela al licuar según la consistencia. Usa queso fresco pasteurizado.
+
+@anticuchos|Anticuchos|t|a|costa|80|4|m|1|Brochetas de corazón de res marinadas en ají panca, vinagre y comino.
+600 g=corazón de res limpio;3 cucharadas=pasta de ají panca;3 cucharadas=vinagre de vino;2 dientes=ajo;1 cucharadita=comino;1 cucharada=aceite;0.5 cucharadita=sal;4 unidades=papa
+Pide el corazón limpio y en trozos parejos. Mezcla vinagre, ají panca, ajo, comino, aceite y sal. | Marina la carne tapada en el refrigerador durante 50 minutos. Cuece las papas en una olla aparte. | Ensarta la carne con las brochetas apoyadas sobre una tabla y desecha la marinada que tocó la carne cruda. | Asa en una plancha estable y gira con pinzas largas. Comprueba una temperatura interna de 71 °C, retira y sirve con papa.
+Prepara toda la mesa antes de encender la plancha y usa un plato limpio para retirar las brochetas.
+
+@tallarines-verdes|Tallarines verdes|t|a,c|costa|35|4|f|1|Pasta con una salsa verde y cremosa de albahaca, espinaca y queso fresco.
+400 g=tallarines;100 g=espinaca;40 g=albahaca;150 g=queso fresco;120 ml=leche evaporada;1 diente=ajo;2 cucharadas=aceite;0.5 cucharadita=sal
+Lava y escurre las hojas. Calienta una cucharada de aceite a fuego medio y saltea la espinaca y el ajo durante dos minutos. | Licúa las hojas templadas con albahaca, queso, leche y el aceite restante. | Cuece la pasta el tiempo del envase. Retira una taza del agua con un cucharón y escurre la pasta con ayuda de un colador firme en el fregadero. | Mezcla pasta y salsa a fuego bajo por un minuto. Agrega agua de cocción a cucharadas si hace falta.
+La pasta debe ofrecer una resistencia leve al morder. Prueba una hebra templada antes de escurrir.
+
+@rocoto-relleno|Rocoto relleno|t|a|sierra|80|4|e|0|Rocotos arequipeños con relleno sazonado de carne y queso gratinado.
+4 unidades=rocoto;350 g=carne de res molida;1 unidad=cebolla;1 cucharada=pasta de ají panca;1 cucharada=aceite;100 g=queso fresco;1 unidad=huevo;60 ml=leche;2 cucharadas=vinagre;25 g=pasas;0.5 cucharadita=sal
+Usa guantes y una tabla firme. Retira la tapa y semillas de los rocotos. Hiérvelos en tres tandas de agua limpia, tres minutos cada una; añade vinagre solo a la última. Deja bajar el vapor antes de escurrir. | Sofríe cebolla y ají panca en el aceite, añade carne y sal y verifica 71 °C. Agrega las pasas. | Rellena los rocotos, cubre con queso y coloca las tapas. Bate huevo y leche y vierte alrededor. | Hornea unos 25 minutos a 190 °C hasta que la mezcla de huevo cuaje. Retira la fuente con manoplas y deja reposar cinco minutos.
+El picor varía incluso tras hervir. Mantén buena ventilación y no te toques ojos ni cara al trabajar con rocoto.
+
+@seco-de-res|Seco de res|t|a|costa|115|4|m|0|Guiso de res cocido lentamente en una salsa de culantro con arvejas y zanahoria.
+700 g=res para guiso;1 taza=culantro;2 tazas=caldo de res;1 unidad=cebolla;2 dientes=ajo;2 cucharadas=pasta de ají amarillo;1 unidad=zanahoria;1 taza=arvejas;1 cucharada=aceite;0.5 cucharadita=sal
+Seca la carne en cubos y séllala en tandas con el aceite. Mientras tanto, licúa el culantro lavado con media taza del caldo. | Retira la carne y sofríe la cebolla, el ajo y el ají en la misma olla unos cinco minutos. | Devuelve la carne, añade la salsa de culantro, sal y el caldo restante. Tapa y cocina a hervor suave de 70 a 90 minutos, hasta que la carne ceda al tenedor. | Incorpora la zanahoria en cubos y las arvejas en los últimos 15 minutos. Deja reposar cinco minutos.
+Si el líquido se reduce demasiado antes de que la carne ablande, añade un poco de agua caliente con un cucharón, sin verterla de golpe.
+
+@carapulcra|Carapulcra|t|a|costa|95|4|m|1|Guiso de papa seca tostada, cerdo, ají panca y maní molido.
+300 g=papa seca;450 g=cerdo para guiso;1 unidad=cebolla;2 dientes=ajo;3 cucharadas=pasta de ají panca;60 g=maní tostado;3 tazas=caldo;1 cucharada=aceite;0.5 cucharadita=sal
+Tuesta la papa seca en una olla sin aceite unos tres minutos, removiendo, y remójala 25 minutos en agua templada. Escúrrela. | Sofríe el cerdo en cubos y retíralo. Cocina en la misma olla cebolla, ajo y ají panca cinco minutos. | Incorpora el cerdo, la papa seca, la sal y el caldo. Cocina tapado a fuego bajo 45 a 55 minutos, hasta que la papa se ablande. | Agrega el maní molido, remueve cinco minutos y deja reposar antes de servir.
+Remueve especialmente cerca del final para que no se pegue. Contiene maní; informa a tus comensales.
+
+@tacu-tacu|Tacu tacu|t|a,c|costa|30|4|m|1|Frejoles y arroz salteados con aderezo criollo en una tortilla de borde dorado.
+2 tazas=frejoles cocidos;2 tazas=arroz cocido;1 unidad=cebolla;2 dientes=ajo;1 cucharada=pasta de ají amarillo;2 cucharadas=aceite;0.25 cucharadita=sal
+Machaca los frejoles con un tenedor hasta dejar algunos trozos. Mezcla con el arroz. | Sofríe cebolla y ajo en una cucharada de aceite, agrega el ají dos minutos y mezcla con los granos. | Forma cuatro porciones compactas y dóralas con el aceite restante en una sartén estable. Gíralas con una espátula ancha, lejos del cuerpo. | Si los granos eran sobras refrigeradas, comprueba que el centro alcance 74 °C antes de servir.
+Si la mezcla no se une, aplasta un poco más de frejol. Usa arroz que se haya enfriado y refrigerado pronto.
+
+@avena-platano-canela|Avena con plátano y canela|v|d|-|15|2|f|1|Avena suave de desayuno endulzada con plátano maduro, sin necesidad de azúcar añadida.
+80 g=avena en hojuelas;250 ml=leche semidescremada;150 ml=agua;120 g=plátano;0.5 cucharadita=canela molida
+Calienta agua y leche a fuego medio en una olla estable. Cuando empiece el hervor suave, agrega avena y canela. | Cocina a fuego bajo entre seis y ocho minutos. Remueve con cuchara de mango largo, sobre todo al espesar. | Aplasta la mitad del plátano e intégrala fuera del fuego. Reparte en dos tazones y pon el resto en rodajas.
+Usa plátano maduro y añade la canela antes de probar si necesita más dulzor.
+Sustituye la leche semidescremada por bebida de soya sin azúcar o el plátano por pera madura.
+Aproximadamente 260 kcal por porción, sin toppings.
+
+@pan-integral-palta-huevo|Pan integral con palta y huevo|v|d|-|15|2|f|1|Tostadas con palta al limón y huevo firme, para un desayuno rápido.
+4 rebanadas=pan integral;1 unidad=palta;2 unidades=huevo;1 unidad=limón;0.25 cucharadita=sal
+Cuece los huevos a hervor suave durante diez minutos; pásalos con una espumadera a agua fría. | Tuesta el pan sin introducir utensilios metálicos en la tostadora. Machaca la pulpa de palta con jugo de limón y sal. | Pela y corta los huevos cuando se enfríen. Unta la palta y reparte el huevo entre las tostadas.
+Mide la sal antes de añadirla; el limón da sabor sin depender de más sal.
+Si no tienes palta, usa garbanzos cocidos triturados con limón.
+
+@quinua-leche-frutas|Quinua con leche y frutas|v|d|-|30|2|f|1|Quinua cremosa con manzana, pasas y un aroma delicado de canela.
+80 g=quinua;200 ml=agua;250 ml=leche semidescremada;1 unidad=manzana;20 g=pasas;1 rama=canela
+Enjuaga la quinua con un colador fino. Cuécela con el agua y la canela aproximadamente 15 minutos. | Añade la leche y cocina a fuego bajo ocho minutos más, removiendo para que no se pegue. Retira la canela. | Lava y corta la manzana en cubitos sobre una tabla firme. Reparte la quinua y cubre con manzana y pasas.
+Agrega la fruta al servir y guarda cualquier sobrante de quinua en el refrigerador.
+Usa pera en vez de manzana o bebida de soya sin azúcar en lugar de leche.
+
+@yogur-granola-fresas|Yogur natural con granola y fresas|v|d|-|10|2|f|1|Vasos de yogur, fresas frescas y granola crujiente listos en minutos.
+300 g=yogur natural sin azúcar;150 g=fresa;50 g=granola sin azúcar añadida
+Lava las fresas con agua corriente, retira sus hojas y córtalas en cuartos. | Divide el yogur en dos vasos o cuencos. Agrega las fresas y una segunda capa de yogur si quieres. | Pon la granola encima justo antes de comer para que no pierda textura.
+Elige yogur natural y revisa el azúcar añadido de la granola en la etiqueta.
+Reemplaza fresas por fruta de temporada y granola por avena tostada.
+
+@tortitas-avena-platano|Tortitas de avena y plátano|v|d|-|20|2|f|1|Tortitas pequeñas, blandas por dentro y fáciles de preparar con plátano maduro.
+60 g=avena en hojuelas;1 unidad=plátano;2 unidades=huevo;0.5 cucharadita=canela molida;1 cucharadita=aceite
+Aplasta el plátano en un cuenco y bátelo con los huevos, la avena y la canela. Deja hidratar cinco minutos. | Engrasa una sartén estable y caliéntala a fuego medio bajo. Vierte porciones de dos cucharadas. | Cocina tres minutos por el primer lado, hasta que los bordes se afirmen. Voltea con espátula y cocina dos minutos más, hasta que la mezcla cuaje y alcance 71 °C.
+Sirve con fruta fresca en vez de jarabe si prefieres un desayuno sin azúcar añadida.
+Cambia la avena por harina integral, ajustando con una cucharada de agua si la masa resulta muy espesa.
+
+@quinua-verduras|Quinua graneada con verduras|v|a,c|-|30|3|f|1|Quinua suelta con zanahoria, pimiento y arvejas, aliñada con limón.
+180 g=quinua;360 ml=agua;1 unidad=zanahoria;1 unidad=pimiento rojo;0.5 taza=arvejas;1 cucharada=aceite;1 unidad=limón;0.25 cucharadita=sal
+Lava la quinua en un colador fino. Cocina con el agua y la sal, tapada y a fuego bajo, de 15 a 18 minutos. | Corta zanahoria y pimiento en cubitos. Saltéalos junto con las arvejas en el aceite a fuego medio unos ocho minutos, hasta que la zanahoria ceda al tenedor. | Deja reposar la quinua cinco minutos, sepárala con un tenedor y mézclala con las verduras y el limón.
+Compra verduras de temporada o aprovecha las que ya tienes. Para un plato más completo, acompaña con legumbres.
+Cambia pimiento y arvejas por zapallito italiano o verduras congeladas sin salsa.
+Aproximadamente 305 kcal por porción, considerando quinua pesada en seco y todo el aceite indicado.
+
+@pollo-plancha-ensalada|Pollo a la plancha con ensalada|v|a|-|30|2|f|1|Pollo dorado con una ensalada fresca de pepino, tomate y hojas verdes.
+300 g=pechuga de pollo;100 g=lechuga;1 unidad=pepino;2 unidades=tomate;1 unidad=limón;1 cucharada=aceite de oliva;0.25 cucharadita=sal
+Lava y corta las verduras antes de manipular el pollo. Mezcla la mitad del aceite con el limón y sala ligeramente. | Pide los filetes de grosor parejo. Úntalos con el aceite restante y cocínalos en plancha estable a fuego medio, de cinco a siete minutos por lado. | Verifica 74 °C en el centro del pollo. Retira con pinzas limpias y sirve con las verduras aliñadas.
+Usa tablas separadas para carne cruda y ensalada y mide el aceite con una cuchara.
+Cambia pollo por filete de pescado y cocínalo a 63 °C; usa repollo si no hay lechuga.
+Aproximadamente 270 kcal por porción, con pechuga sin piel y el aliño indicado.
+
+@pescado-horno-vegetales|Pescado al horno con vegetales|v|a,c|-|35|2|f|0|Filetes de pescado al limón con verduras horneadas y hierbas.
+300 g=filete de pescado;1 unidad=zanahoria;1 unidad=zapallito italiano;1 unidad=cebolla;1 cucharada=aceite de oliva;1 unidad=limón;1 cucharadita=orégano;0.25 cucharadita=sal
+Calienta el horno a 200 °C. Corta las verduras en piezas finas y mezcla en una bandeja con aceite, orégano y la mitad de la sal. | Hornea 15 minutos y abre con manoplas. Pon el pescado con jugo de limón y el resto de la sal entre las verduras. | Hornea otros diez a doce minutos según el grosor, hasta que el centro del pescado marque 63 °C y las verduras estén tiernas.
+Usa una sola bandeja y protege las manos; abre la puerta del horno a un lado, lejos del vapor.
+Usa merluza congelada descongelada en refrigeración o cambia zanahoria por zapallo.
+
+@causa-saludable-pollo|Causa limeña saludable con pollo|v|a|costa|45|4|m|1|Una causa casera de papa amarilla con pollo y yogur natural en el relleno.
+600 g=papa amarilla;240 g=pollo cocido;100 g=yogur natural sin azúcar;1 unidad=palta;2 unidades=limón;1 cucharada=pasta de ají amarillo;0.25 cucharadita=sal
+Cocina la papa hasta que ceda al tenedor, pélala templada y prénsala con el jugo de un limón, ají y sal. | Deshilacha el pollo y mézclalo con el yogur. Corta la palta y añade el resto del jugo. | Monta capas de puré, palta, pollo y puré. Refrigera 15 minutos en recipiente tapado antes de porcionar.
+Usa yogur natural pasteurizado y mantén el relleno refrigerado hasta el momento del armado.
+Puedes reemplazar el pollo por garbanzos cocidos machacados o usar pepino en lugar de palta.
+
+@saltado-verduras-pollo|Saltado de verduras con pollo|v|a|-|30|3|f|1|Pollo con col, zanahoria y pimiento en un saltado ligero de sartén.
+360 g=pechuga de pollo;200 g=repollo;1 unidad=zanahoria;1 unidad=pimiento rojo;1 cucharada=sillao reducido en sodio;1 cucharada=aceite;1 diente=ajo;1 unidad=limón
+Lava y corta las verduras en tiras. Ponlas en un bol y cambia de tabla antes de preparar las tiras de pollo. | Calienta el aceite a fuego medio alto. Saltea el pollo en tandas con ajo hasta que alcance 74 °C y retíralo con pinzas limpias. | Saltea las verduras cinco minutos, añade el sillao, devuelve el pollo y termina con el jugo de limón fuera del fuego.
+Añade el sillao medido; prueba el saltado antes de considerar más condimentos salados.
+Cambia el repollo por brócoli en trozos pequeños o el pollo por tofu firme escurrido.
+
+@ensalada-lentejas|Ensalada de lentejas|v|a,c|-|15|3|f|1|Lentejas con tomate, pepino y hierbas, listas para llevar o compartir frías.
+420 g=lentejas cocidas;2 unidades=tomate;1 unidad=pepino;0.5 unidad=cebolla morada;2 unidades=limón;1 cucharada=aceite de oliva;4 ramas=perejil;0.25 cucharadita=sal
+Enjuaga y escurre las lentejas si vienen en conserva. Lava las verduras y corta tomate, pepino y cebolla en dados. | Mezcla los vegetales, las lentejas y el perejil picado. Aparte bate jugo de limón, aceite y sal con un tenedor. | Añade el aliño, remueve y deja reposar cinco minutos en el refrigerador.
+Enjuagar las legumbres en conserva quita parte de su líquido salado. Transporta la ensalada en una bolsa térmica.
+Puedes reemplazar lentejas por frejoles cocidos o el pepino por apio.
+
+@arroz-integral-verduras-huevo|Arroz integral con verduras y huevo|v|a,c|-|50|3|f|1|Granos de arroz integral con verduras tiernas y huevo revuelto.
+180 g=arroz integral;500 ml=agua;3 unidades=huevo;1 unidad=zanahoria;1 unidad=zapallito italiano;0.5 taza=arvejas;1 cucharada=aceite;0.25 cucharadita=sal
+Cuece el arroz con el agua y la sal según las indicaciones del envase, aproximadamente 35 a 40 minutos. | Corta las verduras en cubos pequeños y saltéalas con arvejas y aceite de seis a ocho minutos. | Bate los huevos, viértelos sobre las verduras y remueve hasta que cuajen y alcancen 71 °C. Incorpora el arroz y sirve caliente.
+Para aprovechar arroz sobrante, refrigéralo pronto tras cocinar y recalienta el plato a 74 °C.
+Usa choclo en vez de arvejas o quinua cocida en lugar de arroz.
+
+@pescado-sudado-peruano|Pescado sudado peruano|v|a,c|costa|30|3|f|0|Una versión casera del sudado, con poca grasa y un caldo ligero de tomate y cebolla.
+450 g=filete de pescado;2 unidades=tomate;1 unidad=cebolla morada;1 cucharada=pasta de ají amarillo;180 ml=caldo de pescado sin sal;1 cucharadita=aceite;4 ramas=culantro;1 unidad=limón
+Corta cebolla y tomate en gajos. Cocina la cebolla con el aceite en una olla de fondo ancho unos cuatro minutos y añade el ají. | Agrega tomate y caldo. Hierve suavemente cinco minutos y coloca los filetes encima sin apilarlos. | Tapa y cocina a fuego bajo ocho a diez minutos, hasta 63 °C en el centro. Sirve con limón y culantro picado.
+Mide el centro del filete con un termómetro, sin apoyar la sonda en el fondo de la olla.
+Cambia culantro por perejil o usa agua con orégano si no tienes caldo sin sal.
+
+@sopa-quinua-verduras|Sopa de quinua con verduras|v|c|-|35|4|f|1|Sopa de quinua con zapallo, zanahoria y papa, ligera y reconfortante.
+80 g=quinua;250 g=zapallo;1 unidad=zanahoria;1 unidad=papa;1 unidad=cebolla;1 L=caldo de verduras sin sal;1 cucharadita=aceite;0.25 cucharadita=sal
+Lava la quinua en un colador fino. Corta las verduras en dados parejos en una tabla estable. | Sofríe la cebolla con el aceite en una olla, cinco minutos a fuego medio. | Añade caldo, papas, zanahoria, zapallo y quinua. Tapa parcialmente y cocina a hervor suave 20 minutos. | Verifica que la papa se deshaga al presionar con un tenedor, sazona y sirve con cucharón.
+Corta las verduras en tamaños similares para que se ablanden al mismo tiempo.
+Cambia zapallo por camote o añade acelga en los últimos tres minutos.
+
+@ensalada-pollo-palta|Ensalada de pollo y palta|v|c|-|15|2|f|1|Pollo cocido, palta y hojas frescas con un aliño simple de limón y yogur.
+200 g=pollo cocido;1 unidad=palta;100 g=lechuga;1 unidad=tomate;60 g=yogur natural sin azúcar;1 unidad=limón;0.25 cucharadita=sal
+Lava y seca la lechuga y el tomate. Trocea las hojas y corta el tomate en gajos. | Deshilacha el pollo y corta la pulpa de palta sobre la tabla, no en la mano. | Bate yogur, limón y sal, mezcla con las verduras, el pollo y la palta y sirve inmediatamente.
+Prepara el aliño aparte si vas a guardar una porción. Refrigera el pollo y la ensalada.
+Cambia el pollo por garbanzos cocidos o la lechuga por espinaca tierna.
+
+@tortilla-espinaca|Tortilla de espinaca|v|c|-|20|2|f|1|Tortilla tierna de huevo con espinacas salteadas y cebolla.
+4 unidades=huevo;150 g=espinaca;0.5 unidad=cebolla;1 cucharadita=aceite;0.25 cucharadita=sal
+Lava la espinaca, escurre bien y pícala en trozos grandes. Sofríe la cebolla con aceite durante tres minutos. | Agrega la espinaca, saltea dos minutos y retira el líquido sobrante con un cucharón cuando se temple. | Añade los huevos batidos con sal, tapa y cocina a fuego bajo de cinco a ocho minutos, hasta que esté firme y alcance 71 °C en el centro.
+Usa una tapa en lugar de voltear la tortilla si girarla en caliente te resulta incómodo.
+Reemplaza espinaca por acelga y cocina un poco más si usas tallos.
+Aproximadamente 195 kcal por porción, con dos huevos grandes y la mitad del aceite y las verduras indicados.
+
+@crema-zapallo|Crema de zapallo|v|c|-|35|4|f|1|Crema de zapallo y zanahoria con textura suave, sin necesidad de nata.
+600 g=zapallo;1 unidad=zanahoria;1 unidad=cebolla;700 ml=caldo de verduras sin sal;1 cucharada=aceite;0.25 cucharadita=sal;0.5 cucharadita=jengibre rallado
+Pela y corta el zapallo y la zanahoria, o utiliza verduras ya cortadas. Saltea cebolla y jengibre cinco minutos. | Añade las verduras y el caldo. Cocina a fuego suave 20 a 25 minutos, hasta que se aplasten con el tenedor. | Apaga el fuego y deja templar antes de triturar sin cerrar herméticamente una mezcla caliente. Ajusta la sal y calienta de nuevo para servir.
+Tritura en tandas templadas o con batidora de mano, sumergiendo el cabezal antes de encenderla para evitar salpicaduras.
+Sustituye parte del zapallo por camote o usa agua y perejil si no tienes caldo.
+
+@ensalada-garbanzos|Ensalada de garbanzos|v|c,a|-|15|3|f|1|Garbanzos con tomate, pepino y hierbas, aderezados justo antes de servir.
+420 g=garbanzos cocidos;2 unidades=tomate;1 unidad=pepino;4 ramas=perejil;2 unidades=limón;1 cucharada=aceite de oliva;0.25 cucharadita=sal
+Enjuaga y escurre los garbanzos. Lava y corta tomate y pepino en cubos pequeños. | Pica el perejil, exprime el limón y bate el jugo con aceite y sal en un frasco bien cerrado. | Mezcla todos los ingredientes y deja reposar cinco minutos en el refrigerador.
+Mantén el aliño separado si preparas la ensalada para el día siguiente.
+Si no hay garbanzos, usa frejol canario; reemplaza perejil por culantro.
+Aproximadamente 300 kcal por porción, con garbanzos cocidos escurridos y todo el aliño indicado.
+
+@chips-camote|Chips de camote al horno|v|s|-|35|3|f|1|Láminas de camote crujientes al horno con un toque de pimentón.
+360 g=camote;1 cucharada=aceite;0.5 cucharadita=pimentón;0.25 cucharadita=sal
+Calienta el horno a 190 °C. Lava el camote y usa láminas precortadas o córtalo fino con el apoyo de una tabla fija. | Seca las láminas y mezcla con aceite y pimentón. Distribuye sin amontonar en una bandeja con papel de horno. | Hornea de 18 a 24 minutos. Voltea con pinzas y manoplas a mitad de cocción. Sala y deja enfriar en rejilla para que queden firmes.
+No hace falta añadir aceite al final. Si las láminas son gruesas, quedarán tiernas más que crujientes.
+Puedes usar papa en láminas del mismo grosor. Verifica la firmeza durante los últimos minutos.
+Aproximadamente 145 kcal por porción, si se usa todo el aceite.
+
+@frutas-picadas|Frutas picadas|v|s,d|-|12|2|f|1|Papaya, piña y plátano en una mezcla fresca sin almíbar.
+200 g=papaya;150 g=piña;150 g=plátano;15 ml=jugo de limón
+Lava las frutas antes de cortar. Pela y retira las semillas de la papaya y el centro duro de la piña, o usa fruta limpia precortada. | Corta la pulpa en dados y el plátano en rodajas. Mézclalos en un tazón con el limón. | Sirve al momento o refrigera en un recipiente limpio hasta servir.
+El jugo de limón realza el sabor; no es necesario añadir almíbar ni miel.
+Usa mango o melón de temporada en lugar de papaya o piña.
+Aproximadamente 150 kcal por porción, calculadas con fruta fresca sin almíbar.
+
+@yogur-semillas|Yogur con semillas|v|s,d|-|10|2|f|1|Yogur natural con manzana firme y chía hidratada.
+250 g=yogur natural entero sin azúcar;12 g=chía;100 g=manzana
+Reparte el yogur en dos cuencos y remueve con la chía. Refrigera mientras preparas la manzana. | Lava la manzana, quita el centro y corta en dados. | Añade la fruta al yogur, remueve y sirve fresco.
+Mezcla la chía en el yogur para hidratarla, en lugar de tomar las semillas secas por separado.
+Utiliza linaza molida en vez de chía o pera en lugar de manzana.
+Aproximadamente 130 kcal por porción con yogur entero natural sin azúcar.
+
+@galletas-avena|Galletas caseras de avena|v|s|-|30|4|f|1|Bocaditos de avena al horno con plátano, pasas y canela.
+120 g=avena en hojuelas;2 unidades=plátano;30 g=pasas;0.5 cucharadita=canela molida
+Precalienta a 180 °C y cubre una bandeja con papel de horno. Aplasta el plátano en un bol. | Agrega avena, pasas y canela y deja hidratar cinco minutos. Forma ocho discos con una cuchara. | Hornea de 15 a 18 minutos, hasta que los discos se sientan firmes al tocarlos suavemente con la espátula. Retira con manoplas y enfría.
+Sirve dos unidades por porción. Los plátanos maduros aportan dulzor sin azúcar añadida.
+Cambia pasas por manzana rallada escurrida; extiende un poco el horneado si la masa queda húmeda.
+
+@canchita|Canchita con poco aceite|v|s|-|12|2|f|1|Maíz para reventar hecho en olla, con el aceite justo para una merienda crujiente.
+40 g=maíz para canchita;5 ml=aceite;0.25 cucharadita=sal
+Coloca el maíz y el aceite en una olla estable con tapa, todavía fría. Pon a fuego medio. | Mantén la tapa puesta y escucha el ritmo de los estallidos. Mueve suavemente la olla solo si sus asas lo permiten, con manoplas secas. | Apaga cuando pasen dos o tres segundos entre estallidos. Espera a que cese el ruido y abre la tapa alejándola de tu rostro. Sala y reparte.
+No agregues agua al aceite y evita servir canchita a niños pequeños por riesgo de atragantamiento.
+En lugar de sal, espolvorea pimentón dulce después de cocinar.
+Aproximadamente 95 kcal por porción si se usa todo el aceite indicado.
+
+@suspiro-limena|Suspiro a la limeña|p|p|costa|55|6|m|0|Dulce de leche y yemas con merengue de oporto y un toque de canela.
+395 g=leche condensada;400 ml=leche evaporada;3 unidades=yema pasteurizada;90 g=clara pasteurizada apta para montar;130 g=azúcar;60 ml=oporto;0.5 cucharadita=canela molida
+Reduce ambas leches removiendo a fuego bajo unos 20 minutos, hasta que la mezcla cubra una cuchara. | Fuera del fuego bate las yemas con un poco de la leche caliente y luego intégralas. Regresa al fuego bajo hasta 71 °C sin hervir. Reparte en copas resistentes y enfría. | Calienta el oporto y el azúcar en una olla estable hasta 118 °C usando termómetro. Bate las claras pasteurizadas y añade el almíbar en hilo por un lado del bol sin acercar las manos a las varillas. | Bate hasta que el merengue esté firme y templado. Reparte sobre la crema fría y espolvorea canela.
+El almíbar provoca quemaduras y debe medirse con termómetro; si no tienes equipo adecuado, sirve la crema sin merengue. Para menos azúcar, usa copas pequeñas y menos cobertura; el oporto no debe considerarse libre de alcohol al hervirlo.
+
+@mazamorra-morada|Mazamorra morada|p|p|costa|65|6|f|1|Postre de maíz morado espesado con almidón, piña, manzana y canela.
+300 g=maíz morado;1.5 L=agua;200 g=piña;1 unidad=manzana;1 rama=canela;3 unidades=clavo de olor;70 g=azúcar;45 g=almidón de camote;1 unidad=limón
+Hierve el maíz lavado con canela, clavo y agua durante 40 minutos. Apaga el fuego y cuela el líquido con un cucharón y colador estable. | Reserva y enfría media taza del líquido para disolver el almidón. Corta la piña y manzana en cubitos y cocínalas en el resto del líquido con azúcar durante ocho minutos. | Vierte el almidón disuelto poco a poco, sin dejar de remover. Cocina a fuego bajo hasta que la mezcla cubra la cuchara. Añade el limón al apagar.
+Empieza con la mitad de azúcar si la fruta está madura; prueba una cucharadita templada antes de ajustar.
+
+@arroz-con-leche|Arroz con leche|p|p|costa|45|6|f|1|Arroz cremoso al estilo casero con vainilla y canela.
+150 g=arroz;450 ml=agua;700 ml=leche;60 g=azúcar;1 rama=canela;1 cucharadita=extracto de vainilla;0.5 cucharadita=canela molida
+Cocina el arroz con agua y canela, tapado a fuego bajo, unos 15 minutos. | Agrega la leche y cocina suavemente otros 15 minutos, removiendo para que no se adhiera. | Añade azúcar y vainilla. Remueve cinco minutos, retira la rama y deja templar antes de servir con canela molida.
+Puedes usar 35 gramos de azúcar y ajustarla al final. Si lo sirves frío, refrigera el arroz pronto en porciones pequeñas.
+
+@picarones|Picarones|p|p|costa|140|8|e|1|Aros de zapallo y camote con una miel de chancaca, canela y naranja.
+200 g=zapallo;200 g=camote;350 g=harina de trigo;7 g=levadura seca;120 ml=agua tibia;1 cucharadita=anís;500 ml=aceite de fritura;150 g=chancaca;200 ml=agua;1 rama=canela;1 tira=cáscara de naranja
+Cuece zapallo y camote hasta ablandar, escurre y prensa cuando estén templados. Mezcla con harina, levadura, anís y agua tibia. | Bate hasta que la masa esté elástica y pegajosa. Cubre y deja fermentar unos 60 minutos. | Hierve chancaca, 200 mililitros de agua, canela y cáscara unos 15 minutos. Retira especias y deja templar. | Calienta aceite a 175 °C en una olla firme, sin pasar de un tercio. Sobre una bandeja, forma aros de masa y bájalos con una espumadera seca de mango largo. Fríe en tandas unos dos minutos por lado, retira con espumadera y sirve con la miel.
+Usa un termómetro, mantén las manos lejos del aceite y no dejes la olla sola. Sirve una cucharadita de miel aparte para una porción con menos azúcar.
+
+@torta-chocolate|Torta de chocolate|p|p|-|65|10|m|0|Bizcocho de cacao preparado en un solo molde, para cortar en porciones suaves.
+220 g=harina de trigo;45 g=cacao amargo;160 g=azúcar;2 unidades=huevo;200 ml=leche;90 ml=aceite;2 cucharaditas=polvo de hornear;1 cucharadita=extracto de vainilla;0.25 cucharadita=sal
+Calienta el horno a 175 °C y forra un molde de 22 centímetros. Mezcla harina, cacao, polvo de hornear y sal. | Bate huevos, azúcar, leche, aceite y vainilla. Incorpora la mezcla seca con espátula hasta que no queden bolsas de harina. | Hornea de 32 a 40 minutos hasta que al insertar un palillo en el centro salga sin masa húmeda. Usa manoplas para sacar el molde. | Enfría diez minutos en el molde y pasa a una rejilla.
+Prueba con 135 gramos de azúcar y sirve sin cobertura adicional. No pruebes la masa con harina y huevo crudos.
+
+@alfajores|Alfajores|p|p|costa|70|12|m|0|Tapitas tiernas de maicena rellenas con un poco de manjar blanco.
+150 g=almidón de maíz;100 g=harina de trigo;110 g=mantequilla;50 g=azúcar en polvo;2 unidades=yema;1 cucharadita=extracto de vainilla;120 g=manjar blanco
+Bate mantequilla templada y azúcar. Añade yemas y vainilla y después harina y almidón, sin amasar de más. | Aplana la masa entre papeles de horno y refrigera 20 minutos. Estira a cinco milímetros y corta 24 discos. | Hornea de diez a doce minutos a 165 °C, hasta que estén firmes al levantar con una espátula. Retira con manoplas y enfría. | Une los discos de dos en dos con manjar.
+Omite el azúcar en polvo exterior y usa una capa delgada de manjar para moderar el dulzor.
+
+@queque-platano|Queque de plátano|p|p,s|-|60|8|f|1|Queque húmedo de plátano maduro con vainilla y canela.
+300 g=plátano;200 g=harina de trigo;2 unidades=huevo;65 g=azúcar;60 ml=aceite;2 cucharaditas=polvo de hornear;1 cucharadita=canela molida;1 cucharadita=extracto de vainilla
+Precalienta a 175 °C. Forra un molde rectangular. Aplasta los plátanos y mézclalos con huevos, azúcar, aceite y vainilla. | Agrega harina, polvo de hornear y canela; mezcla solo hasta integrar. Vierte en el molde. | Hornea de 38 a 45 minutos, hasta que un palillo salga sin masa húmeda. Retira con manoplas y enfría antes de cortar.
+Usa plátanos bien maduros y prueba 45 gramos de azúcar para una versión menos dulce.
+
+@gelatina-frutas|Gelatina con frutas|p|p,s|-|195|6|f|1|Gelatina de jugo de manzana con trozos de fresa y durazno.
+600 ml=jugo de manzana sin azúcar añadida;12 g=gelatina sin sabor;150 g=fresa;150 g=durazno
+Hidrata la gelatina cinco minutos en 120 mililitros de jugo frío. Calienta el resto del jugo a fuego medio sin que hierva. | Retira la olla del calor, añade la gelatina y remueve hasta disolver. Deja templar. | Lava las frutas, retira las hojas y el hueso y córtalas. Reparte en seis vasos, vierte el jugo y refrigera tres horas.
+No añadas azúcar al jugo. Evita piña fresca o papaya cruda en esta receta: sus enzimas pueden impedir que cuaje.
+
+@chicha-morada|Chicha morada|b|b|costa|65|8|f|1|Bebida de maíz morado con piña, canela y limón, servida fría.
+350 g=maíz morado;2 L=agua;250 g=piña;1 unidad=manzana;2 ramas=canela;4 unidades=clavo de olor;3 unidades=limón;40 g=azúcar
+Lava el maíz, la piña y la manzana. Hierve el maíz con agua, piña, manzana, canela y clavo a fuego moderado unos 45 minutos. | Apaga el fuego y espera a que baje el vapor. Pasa el líquido con un cucharón por un colador firme. | Cuando esté tibia, añade azúcar y, ya fría, limón. Refrigera antes de servir.
+Prueba primero el dulzor de la fruta; puedes omitir el azúcar. Enfría pronto en una jarra limpia.
+
+@emoliente-peruano|Emoliente peruano|b|b|costa|40|6|f|1|Bebida tibia de cebada tostada y linaza, con limón al final.
+80 g=cebada tostada;30 g=linaza;1.6 L=agua;1 rama=canela;2 unidades=limón;20 g=panela
+Enjuaga la cebada y ponla en una olla amplia con linaza, canela y agua. | Cuando hierva, baja el fuego y cocina suavemente durante 25 a 30 minutos, removiendo un par de veces. | Deja bajar el vapor. Cuela con un cucharón, disuelve la panela y agrega el jugo de limón cuando esté tibio.
+Sirve tibio y prueba el sabor antes de endulzar. La cebada contiene gluten.
+
+@limonada-natural|Limonada natural|b|b|-|10|4|f|1|Limón recién exprimido en agua fría con opción de endulzar al gusto.
+5 unidades=limón;1 L=agua fría;20 g=azúcar
+Lava y exprime los limones. Cuela semillas con un colador pequeño. | Mezcla el jugo con el agua. Si lo prefieres, disuelve el azúcar en una parte del agua antes de unir todo. | Prueba y agrega un poco más de agua si quedó intensa. Sirve fría.
+No exprimas la cáscara con fuerza para evitar un amargor innecesario.
+
+@refresco-maracuya|Refresco de maracuyá|b|b|-|15|4|f|1|Maracuyá diluido en agua y colado, con su acidez característica.
+4 unidades=maracuyá;850 ml=agua fría;25 g=azúcar
+Lava y abre los maracuyás sobre una tabla firme. Retira la pulpa con una cuchara. | Mezcla la pulpa con 200 mililitros del agua y aplástala suavemente contra un colador para separar las semillas. | Agrega el resto de agua, endulza a gusto con el azúcar medida y sirve frío.
+Para no triturar las semillas, cuela con una cuchara en lugar de licuar intensamente.
+
+@jugo-papaya|Jugo de papaya|b|b|-|10|2|f|1|Papaya madura licuada con agua y unas gotas de limón.
+300 g=papaya;260 ml=agua fría;1 unidad=limón
+Lava la papaya, pela la fruta y retira las semillas con cuchara. | Licúa la pulpa en cubos con el agua y una parte del jugo de limón. | Prueba, ajusta con el resto del limón si lo deseas y sirve sin colar.
+La papaya madura ya es dulce. Lava la licuadora después de desenchufarla.
+
+@batido-platano-avena|Batido de plátano y avena|b|b,d|-|10|2|f|1|Batido cremoso de plátano, leche y avena con aroma a canela.
+180 g=plátano;350 ml=leche;35 g=avena en hojuelas finas;0.25 cucharadita=canela molida
+Deja la avena cinco minutos en la leche fría. Pela el plátano y pártelo en trozos. | Licúa todo con canela hasta que no queden trozos grandes. | Reparte en dos vasos y sirve frío.
+Para una textura más ligera, añade un poco de agua en vez de azúcar. Usa leche o bebida vegetal pasteurizada.
+
+@agua-pina|Agua de piña|b|b|-|15|4|f|1|Refresco ligero de piña fresca, agua y menta.
+300 g=piña;900 ml=agua fría;5 hojas=menta
+Lava y pela la piña, o usa trozos ya limpios. Retira el centro duro. | Licúa la pulpa con la mitad del agua. Mezcla con el resto en una jarra. | Lava la menta, aplasta las hojas entre los dedos limpios y déjalas reposar cinco minutos en el refresco.
+Si prefieres un agua más suave, aumenta el agua o cuela parte de la pulpa.
+
+@infusiones-naturales|Infusiones naturales|b|b|-|12|2|f|1|Hierbaluisa y menta infusionadas en agua caliente, sin azúcar.
+500 ml=agua;6 hojas=hierbaluisa;4 hojas=menta
+Lava las hojas. Lleva el agua a hervor en una tetera o una olla firme y apaga. | Coloca las hojas en una jarra resistente al calor y vierte con cuidado el agua. Tapa y deja reposar cinco minutos. | Cuela y sirve tibia. Usa un indicador de nivel si lo necesitas al llenar cada taza.
+Para variar, usa solo hierbaluisa o menta. Sirve como bebida, sin atribuirle efectos medicinales.
+
+@arroz-mariscos|Arroz con mariscos|t|a|costa|45|4|m|0|Arroz criollo con langostinos, calamar, arvejas y un aderezo de ají panca.
+3 tazas=arroz cocido;250 g=langostino pelado;200 g=calamar limpio;1 unidad=cebolla;1 unidad=pimiento rojo;0.75 taza=arvejas;2 cucharadas=pasta de ají panca;2 dientes=ajo;200 ml=caldo de pescado;1 cucharada=aceite;4 ramas=culantro;0.5 cucharadita=sal
+Pide el calamar limpio y córtalo en anillos fríos. Pica la cebolla, el ajo y el pimiento con una tabla firme. | Sofríe cebolla y ajo en el aceite durante cinco minutos. Añade pimiento y ají panca y remueve dos minutos. | Agrega caldo, arvejas y sal. Tras cinco minutos incorpora los mariscos y cuece suavemente hasta que estén firmes y los langostinos opacos. | Añade arroz y mezcla a fuego medio hasta calentar todo; si era arroz refrigerado, lleva a 74 °C. Termina con culantro picado.
+Sobre cocer el calamar lo endurece. Ten el arroz listo antes de incorporar el marisco y verifica alergias.
+
+@parihuela|Parihuela|t|a|costa|45|4|m|0|Caldo marinero con ajíes, pescado blanco, mejillones y langostinos.
+400 g=pescado blanco;250 g=langostino pelado;8 unidades=mejillón fresco;1 L=caldo de pescado;2 unidades=tomate;1 unidad=cebolla;2 dientes=ajo;2 cucharadas=pasta de ají panca;1 cucharada=aceite;4 ramas=culantro;1 unidad=limón;0.5 cucharadita=sal
+Cepilla los mejillones con agua fría y descarta los quebrados o los abiertos que no se cierren al tocarlos. | Sofríe cebolla, ajo y ají. Agrega tomate picado, caldo y sal. Hierve suavemente 12 minutos. | Incorpora el pescado en cubos y los mejillones. Pasados cuatro minutos, añade los langostinos y cocina hasta que queden firmes, los mejillones se abran y el pescado alcance 63 °C. | Desecha las conchas que no se abrieron. Sirve con culantro y limón.
+Compra mariscos de origen autorizado; cocinarlos no neutraliza todas las toxinas de fuentes no controladas.
+
+@jalea-mixta|Jalea mixta|t|a|costa|45|4|e|0|Fritura crujiente de pescado, calamar y langostino con cebolla al limón.
+350 g=pescado blanco;180 g=calamar limpio;180 g=langostino pelado;100 g=harina de trigo;60 g=almidón de maíz;550 ml=aceite de fritura;1 unidad=cebolla morada;3 unidades=limón;400 g=yuca cocida;0.5 cucharadita=sal
+Corta la cebolla fina, enjuágala con agua fría y mézclala con el jugo de los limones. Seca bien el pescado y el marisco. | Mezcla harina, almidón y sal. Pasa el pescado troceado y el marisco por esa mezcla y sacude el exceso. | Con una olla estable, sin superar un tercio de aceite, mide 175 °C. Fríe en tandas pequeñas con pinzas largas y secas. Verifica 63 °C en el pescado y que los mariscos estén firmes y opacos. | Apaga la hornilla. Escurre en rejilla y sirve con la yuca caliente y la cebolla.
+No frías mariscos congelados ni húmedos. Prepara una rejilla y espumadera antes de encender el fuego.
+
+@chicharron-pescado|Chicharrón de pescado|t|a|costa|35|4|m|0|Bocados de pescado crujiente en un rebozado sencillo de harina y especias.
+600 g=pescado blanco;100 g=harina de trigo;50 g=almidón de maíz;1 cucharadita=pimentón;0.5 cucharadita=sal;500 ml=aceite de fritura;2 unidades=limón
+Corta el pescado limpio en piezas de tres centímetros o pide que lo corten. Sécalo con papel de cocina. | Mezcla harina, almidón, pimentón y sal, cubre el pescado y retira el exceso. | Calienta una cantidad de aceite que no supere un tercio de la olla estable, hasta 175 °C. Baja las piezas con pinzas secas y fríe en tandas, unos tres a cinco minutos, hasta 63 °C en el centro. | Retira con espumadera seca, deja sobre rejilla, apaga el fuego y sirve con limón.
+Usa termómetro de aceite y de alimentos. Para evitar fritura profunda, rocía con poco aceite y hornea en bandeja a 220 °C hasta 63 °C internos.
+
+@sudado-pescado|Sudado de pescado|t|a|costa|40|4|m|0|Pescado cocido al vapor de su propio caldo, con tomate, cebolla y un poco de chicha de jora.
+650 g=pescado blanco en filetes;3 unidades=tomate;1 unidad=cebolla morada;2 dientes=ajo;2 cucharadas=pasta de ají amarillo;120 ml=chicha de jora;250 ml=caldo de pescado;1 cucharada=aceite;4 ramas=culantro;0.5 cucharadita=sal
+Pica el ajo y corta tomate y cebolla en gajos. Sofríe ajo, ají y cebolla cuatro minutos en una olla ancha con aceite. | Vierte caldo y chicha, incorpora el tomate y la sal y hierve suavemente ocho minutos. | Acomoda el pescado sin superponerlo. Tapa y cocina a fuego medio bajo de ocho a doce minutos, hasta 63 °C. | Retira con espátula ancha, baña con el caldo y espolvorea culantro.
+Reemplaza la chicha por más caldo y un chorrito de limón si deseas evitar el alcohol. No levantes la tapa hacia tu rostro.
+
+@tiradito|Tiradito peruano|t|a|costa|25|4|m|0|Láminas de pescado frío con una salsa cítrica de ají amarillo.
+450 g=pescado blanco apto para consumo crudo;5 unidades=limón;3 cucharadas=pasta de ají amarillo;60 ml=caldo de pescado frío;1 cucharadita=jengibre rallado;0.5 cucharadita=sal;1 taza=choclo cocido
+Pide láminas finas o corta el pescado frío con un cuchillo adecuado y sobre una tabla fija. Mantén las láminas en el refrigerador. | Mezcla el jugo de los limones, el ají, el caldo frío, el jengibre y la sal. Cuela la salsa para una textura fina. | Acomoda el pescado en un plato frío y cubre con la salsa justo antes de servir, con el choclo.
+El limón no elimina los riesgos del pescado crudo. Pide pescado de proveedor controlado apto para ese consumo o cocina el filete a 63 °C, refrigera y luego lamina para una variante de menor riesgo.
+
+@cau-cau|Cau cau|t|a|costa|100|4|m|1|Mondongo y papa en un guiso de ají amarillo, palillo y hierbabuena.
+600 g=mondongo limpio;500 g=papa;1 unidad=cebolla;2 dientes=ajo;2 cucharadas=pasta de ají amarillo;0.5 cucharadita=palillo molido;6 hojas=hierbabuena;1 cucharada=aceite;1.5 L=agua;0.5 cucharadita=sal
+Cuece el mondongo limpio en el agua hasta que esté tierno, de 50 a 65 minutos o según su envase si es precocido. Reserva dos tazas del caldo. | Templa y corta el mondongo y la papa en cubos. Sofríe cebolla, ajo, ají y palillo en una olla unos cinco minutos. | Añade mondongo, papa, sal y el caldo reservado. Tapa y cocina de 15 a 20 minutos, hasta que la papa ceda al tenedor. | Añade la hierbabuena al apagar y deja reposar cinco minutos.
+Pide mondongo limpio y utiliza utensilios separados para tocarlo antes y después de cocinar.
+
+@choritos-chalaca|Choritos a la chalaca|t|a|costa|30|4|m|0|Mejillones cocidos en su concha con cebolla, tomate, choclo y limón.
+16 unidades=mejillón fresco;1 unidad=cebolla morada;2 unidades=tomate;0.5 taza=choclo cocido;4 unidades=limón;1 unidad=ají limo;4 ramas=culantro;250 ml=agua;0.25 cucharadita=sal
+Limpia las conchas y descarta las rotas o abiertas que no se cierren al tocarlas. Pon el agua en una olla estable. | Cocina los mejillones al vapor tapados de cinco a ocho minutos. Retira con pinzas y desecha los que sigan cerrados. | Mezcla tomate y cebolla picados con choclo, limón, ají, culantro y sal. | Cuando las conchas estén tibias, separa una mitad y coloca encima una cucharada de salsa. Sirve o refrigera de inmediato.
+Ábrelos lejos del vapor y evita poner mejillones cocidos en el plato que tuvo los crudos.
+
+@escabeche-pescado|Escabeche de pescado|t|a|costa|45|4|m|0|Pescado con una salsa agridulce de cebolla, vinagre y ajíes peruanos.
+600 g=filete de pescado;2 unidades=cebolla morada;2 cucharadas=pasta de ají panca;1 unidad=ají amarillo;80 ml=vinagre de vino;120 ml=agua;50 g=harina de trigo;3 cucharadas=aceite;1 cucharadita=orégano;0.5 cucharadita=sal
+Seca y sala el pescado, cúbrelo con harina y retira el exceso. Dora con dos cucharadas de aceite en sartén estable, hasta 63 °C en el centro. | Retira el pescado con espátula. En el aceite restante sofríe cebolla en gajos, ají en tiras y pasta de ají panca. | Agrega vinagre, agua y orégano y hierve suavemente seis minutos, dejando la cebolla tierna pero firme. | Baña el pescado con la salsa y deja reposar diez minutos antes de servir.
+Si vas a servir el escabeche frío, refrigéralo después de templarlo. El vinagre de esta receta no lo hace estable a temperatura ambiente.
+
+@tacu-tacu-bistec|Tacu tacu con bistec|t|a|costa|35|4|m|0|Tortillas de frejoles y arroz doradas, con bistec y cebolla al limón.
+2 tazas=frejoles cocidos;2 tazas=arroz cocido;4 unidades=bistec de res;2 unidades=cebolla morada;2 dientes=ajo;1 cucharada=pasta de ají amarillo;3 cucharadas=aceite;2 unidades=limón;0.5 cucharadita=sal
+Corta una cebolla en tiras y mézclala con el limón. Pica la otra y sofríela con ajo y ají en una cucharada de aceite. | Aplasta los frejoles, mezcla con arroz y aderezo y forma cuatro tortillas. Dóralas con otra cucharada de aceite; si usas sobras, caliéntalas a 74 °C. | Sala y cocina los bistecs en sartén estable con el aceite restante, hasta 63 °C. Reposa tres minutos sobre un plato limpio. | Sirve cada tortilla con un bistec y cebolla al limón.
+Cocina las tortillas y la carne en tandas para no saturar la sartén y usa una espátula amplia para voltear las tortillas.
+
+@pachamanca|Pachamanca|t|a|sierra|115|6|e|0|Versión al horno del encuentro andino de carnes, papas, habas y hierbas.
+700 g=muslo de pollo;500 g=cerdo para asar;500 g=papa;400 g=camote;250 g=habas tiernas;1 taza=huacatay;0.5 taza=chincho;3 cucharadas=pasta de ají panca;80 ml=vinagre;2 cucharadas=aceite;1 cucharadita=sal
+Licúa las hierbas lavadas con ají, vinagre, aceite y sal. Marina las carnes tapadas en refrigeración al menos 40 minutos. | Calienta el horno a 190 °C. Coloca papas y camotes en trozos y habas en una fuente firme; pon encima las carnes, separadas. Tapa con papel de aluminio. | Hornea tapado unos 45 minutos. Comprueba 74 °C en el pollo y 63 °C en el cerdo entero, más tres minutos de reposo. Verifica que los tubérculos cedan al tenedor. | Retira con manoplas y abre el papel lejos del rostro. Reposa antes de repartir.
+La forma ancestral se cocina bajo tierra con piedras calientes. Esta adaptación evita manipular piedras o brasas y conserva sus hierbas características.
+
+@cuy-chactado|Cuy chactado|t|a|sierra|60|4|e|0|Cuy porcionado, sazonado con ajo y limón y dorado con harina de maíz.
+2 unidades=cuy de criadero limpio;2 unidades=limón;3 dientes=ajo;1 cucharadita=comino;120 g=harina de maíz;450 ml=aceite de fritura;1 cucharadita=sal
+Pide al proveedor que lo limpie y porcione. Seca las piezas, frota con ajo molido, comino, limón y sal, y refrigera tapadas 20 minutos. | Escurre y seca las piezas cuando toque cocinar. Cúbrelas con harina de maíz y sacude el exceso. | En una sartén profunda y estable, calienta aceite sin pasar de un tercio y fríe a 170 °C en tandas con pinzas largas y secas. Gira con cuidado y verifica 74 °C en la parte gruesa sin tocar hueso. | Retira con espumadera y deja escurrir en rejilla. Apaga la hornilla antes de mover la sartén.
+Tradicionalmente se aplana con peso. Pide las piezas aplanadas en origen para no colocar piedras ni pesos sueltos en aceite caliente.
+
+@caldo-gallina|Caldo de gallina|t|a,c|sierra|145|4|m|1|Caldo concentrado de gallina con papa, fideos, huevo y cebolla china.
+800 g=gallina en presas;2 L=agua;4 unidades=papa amarilla;150 g=fideos;4 unidades=huevo;1 trozo=jengibre fresco;2 ramas=cebolla china;0.5 cucharadita=sal
+Pon la gallina, agua y jengibre en una olla estable. Cocina a hervor suave parcialmente tapada de 90 a 110 minutos, hasta que esté tierna y alcance 74 °C. | Aparte hierve los huevos unos diez minutos, enfría y pela. Añade las papas peladas al caldo. | Después de diez minutos agrega los fideos y sal. Cocina según su envase, comprobando que las papas cedan al tenedor. | Sirve cada porción con una presa, papa, fideos, huevo y cebolla china picada.
+Para quitar exceso de grasa, retira parte de la superficie con un cucharón sin mover la olla caliente.
+
+@chupe-quinua|Chupe de quinua|t|a,c|sierra|45|4|f|1|Sopa andina de quinua, papa, zapallo, leche y queso fresco.
+140 g=quinua;350 g=papa;250 g=zapallo;1 unidad=cebolla;2 dientes=ajo;1 L=caldo de verduras;180 ml=leche evaporada;120 g=queso fresco;1 cucharada=aceite;0.5 cucharadita=sal
+Enjuaga la quinua en colador fino. Pela o compra precortados el zapallo y las papas, y córtalos en cubos pequeños. | Sofríe cebolla y ajo con aceite cinco minutos. Agrega caldo, quinua, papa, zapallo y sal. | Cocina a hervor suave 22 minutos, hasta que la quinua y la papa estén tiernas. Añade leche y queso cortado. | Calienta dos minutos sin hervor fuerte y sirve con cucharón.
+Si quieres más cuerpo, aplasta unos cubos de zapallo con el cucharón en vez de añadir harina.
+
+@olluquito-charqui|Olluquito con charqui|t|a|sierra|55|4|m|1|Olluco en tiras con carne seca deshilachada y ají panca.
+700 g=olluco;180 g=charqui de res;1 unidad=cebolla;2 dientes=ajo;2 cucharadas=pasta de ají panca;1 cucharada=aceite;200 ml=caldo sin sal;4 ramas=perejil
+Enjuaga el charqui y remójalo 20 minutos en agua refrigerada. Escurre, enjuaga y deshilacha o corta fino. | Lava los ollucos y córtalos en tiras con una tabla estable. Sofríe cebolla, ajo y ají unos cinco minutos. | Agrega charqui, olluco y caldo; tapa y cocina suavemente unos 25 minutos, hasta que el olluco se pueda atravesar con un tenedor sin deshacerse. | Incorpora el perejil picado al apagar y prueba la sal antes de servir.
+El charqui suele ser salado. Prueba solo al final, una vez cocido, antes de añadir sal.
+
+@trucha-frita|Trucha frita|t|a|sierra|25|2|m|0|Filetes de trucha dorados en sartén con cobertura fina de harina y limón.
+400 g=filete de trucha;45 g=harina de trigo;3 cucharadas=aceite;2 unidades=limón;0.5 cucharadita=sal;0.25 cucharadita=pimienta
+Pide filetes sin espinas y revísalos antes de enharinar. Sécalos bien y condimenta con sal y pimienta. | Cubre con harina y sacude el sobrante. Calienta el aceite a fuego medio en sartén firme. | Baja los filetes con espátula o pinzas largas, alejándolos de ti. Cocina de tres a cinco minutos por lado, hasta 63 °C internos. | Retira con espátula, apaga el fuego y sirve con limón.
+Secar bien la superficie reduce salpicaduras. Comprueba con un termómetro, no solo por el color de la cobertura.
+
+@adobo-arequipeno|Adobo arequipeño|t|a|sierra|170|4|m|0|Cerdo a fuego lento en un caldo de chicha de jora, ají panca y cebolla.
+750 g=cerdo para guiso;450 ml=chicha de jora;2 unidades=cebolla morada;3 cucharadas=pasta de ají panca;3 dientes=ajo;1 cucharadita=orégano;0.5 cucharadita=comino;0.5 cucharadita=sal;250 ml=agua
+Mezcla el ají, ajo, orégano, comino, chicha y sal. Cubre el cerdo y marina en el refrigerador al menos una hora. | Vierte la carne y la marinada en una olla y añade el agua. Lleva a hervor, baja el fuego y tapa parcialmente. | Cocina de 75 a 90 minutos a hervor suave. Añade cebolla en gajos para los últimos 20 minutos. | Comprueba que el cerdo esté tierno y sirve el caldo con cucharón.
+Puedes usar caldo y una cucharada de vinagre en lugar de chicha si prefieres evitar el alcohol; el sabor será distinto.
+
+@chairo|Chairo|t|a,c|sierra|110|5|m|1|Sopa sustanciosa de res, chuño, verduras y mote, al estilo de la sierra sur.
+500 g=res para guiso;100 g=chuño;250 g=papa;1 unidad=zanahoria;150 g=repollo;1 taza=mote cocido;1 unidad=cebolla;2 L=agua;5 hojas=hierbabuena;0.5 cucharadita=sal
+Remoja el chuño desde la víspera en el refrigerador; enjuágalo y trocéalo. Hierve suavemente la res en el agua unos 60 minutos. | Corta la cebolla, papa, repollo y zanahoria en piezas de tamaño parecido. | Agrega las verduras, chuño y sal al caldo y hierve suavemente otros 25 minutos. Incorpora mote en los últimos diez minutos. | Verifica que papa y chuño estén blandos y que la carne se separe con tenedor. Añade hierbabuena al apagar.
+El tiempo no incluye el remojo. Compra chuño de uso alimentario y sigue sus indicaciones de lavado.
+
+@caldo-mote|Caldo de mote|t|a,c|sierra|130|5|m|1|Caldo serrano de mote y res con hierbabuena, inspirado en la patasca.
+650 g=res con hueso para caldo;3 tazas=mote cocido;2.2 L=agua;1 unidad=papa;1 unidad=cebolla;2 dientes=ajo;6 hojas=hierbabuena;2 ramas=cebolla china;0.5 cucharadita=sal
+Pon la res, el agua, la cebolla partida y el ajo en una olla amplia. Hierve suavemente y retira la espuma con un cucharón. | Cocina tapado parcialmente unos 90 minutos, hasta que la carne se desprenda fácilmente. | Añade papa cortada, sal y mote cocido y continúa 20 minutos. Verifica la papa con tenedor. | Retira huesos con pinzas, añade hierbabuena y termina con cebolla china picada.
+Compra mote ya cocido para esta receta. Si cocinas con hueso, retíralo antes de repartir las porciones.
+
+@papa-rellena|Papa rellena|t|a,s|sierra|75|6|e|1|Papas prensadas con relleno de carne, huevo y aceituna, doradas en sartén.
+900 g=papa amarilla;300 g=carne de res molida;1 unidad=cebolla;2 dientes=ajo;2 unidades=huevo;6 unidades=aceituna negra;1 cucharada=pasta de ají panca;60 g=harina de trigo;4 cucharadas=aceite;0.5 cucharadita=sal
+Hierve las papas hasta ablandar y cuece los huevos diez minutos. Prensa las papas templadas con la mitad de la sal. | Sofríe cebolla, ajo y ají en una cucharada de aceite. Cocina la carne con el resto de sal a 71 °C. Incorpora huevo cocido y aceitunas picadas y deja templar. | Divide la papa en seis porciones, aplánalas en una tabla, rellena y cierra alrededor de la carne. Pasa por harina. | Dora con aceite en sartén estable a fuego medio, girando con espátula ancha por todos lados. Sirve caliente.
+Un relleno frío, sin exceso de líquido, facilita el sellado de la papa y evita que se abra en la sartén.
+
+@juane|Juane de gallina|t|a|selva|110|4|e|0|Paquetes de arroz sazonado con gallina, huevo y aceituna, envueltos en bijao.
+4 unidades=presa de gallina;350 g=arroz;600 ml=caldo de gallina;4 unidades=huevo;2 unidades=huevo crudo;8 unidades=aceituna negra;8 hojas=bijao;1 unidad=cebolla;2 dientes=ajo;1 cucharadita=palillo molido;2 cucharadas=aceite;0.5 cucharadita=sal
+Cuece las presas en el caldo hasta 74 °C y hasta que estén tiernas. Hiérve cuatro huevos aparte por diez minutos. Reserva las presas y el caldo. | Sofríe cebolla y ajo con aceite y palillo. Añade arroz, caldo y sal y cuece hasta que el arroz absorba el líquido. Deja templar y mezcla con los huevos crudos batidos. | Ablanda el bijao limpio con vapor, retira con pinzas y deja enfriar. Sobre dos hojas, pon arroz, una presa, un huevo cocido y dos aceitunas. Cierra y ata con hilo de cocina. | Cuece los paquetes tapados al vapor unos 35 minutos, hasta 74 °C en el centro. Retira con pinzas y deja reposar antes de abrir.
+No calientes las hojas directamente sobre llama. Los huevos crudos ligan el arroz, y los cocidos se ponen enteros dentro de cada paquete.
+
+@tacacho-cecina|Tacacho con cecina|t|a|selva|50|4|m|0|Plátano verde majado con chicharrón, acompañado de cecina amazónica.
+4 unidades=plátano verde;100 g=chicharrón de cerdo cocido;1 cucharada=manteca de cerdo;400 g=cecina amazónica de cerdo;1 cucharadita=aceite;0.25 cucharadita=sal
+Pela los plátanos sobre una tabla firme y corta en trozos. Mezcla con aceite y hornea a 200 °C unos 25 minutos, hasta que se aplasten con un tenedor. | Retira con manoplas. Deja templar y maja el plátano con manteca, chicharrón picado y sal; forma cuatro bolas. | Cocina la cecina en plancha firme con pinzas según las indicaciones del proveedor. Si es cruda, comprueba al menos 63 °C y tres minutos de reposo para un trozo entero de cerdo. | Sirve la cecina con el tacacho tibio.
+Prueba el majado antes de salar; el chicharrón y la cecina suelen tener bastante sal.
+
+@inchicapi|Inchicapi|t|a,c|selva|95|5|m|1|Sopa amazónica de gallina con maní, yuca, harina de maíz y sacha culantro.
+700 g=gallina en presas;1.8 L=agua;350 g=yuca apta para consumo;90 g=maní pelado;50 g=harina de maíz;1 unidad=cebolla;2 dientes=ajo;5 hojas=sacha culantro;1 cucharada=aceite;0.5 cucharadita=sal
+Cuece la gallina a hervor suave de 55 a 70 minutos hasta que esté tierna y a 74 °C. Reserva una taza del caldo para enfriarla. | Hierve yuca pelada en agua aparte hasta que esté completamente tierna, desecha esa agua y retira la fibra central. Licúa maní y harina con el caldo ya templado. | Sofríe cebolla y ajo con aceite. Añade el aderezo y el maní licuado al caldo, junto con la sal. Remueve y hierve suavemente 15 minutos. | Incorpora la yuca y el sacha culantro picado y sirve caliente.
+Contiene maní. Usa yuca de comercio apta para consumo humano, pelada y completamente cocida.
+
+@patarashca|Patarashca|t|a|selva|40|4|m|0|Pescado aromático al horno, envuelto en hojas de bijao con cebolla y sacha culantro.
+600 g=filete de pescado;4 hojas=bijao;1 unidad=cebolla morada;1 unidad=tomate;1 unidad=ají dulce;2 dientes=ajo;5 hojas=sacha culantro;2 unidades=limón;0.5 cucharadita=sal
+Precalienta a 200 °C. Lava el bijao, ablanda sobre vapor con pinzas y deja enfriar. | Pica tomate, cebolla, ajo, ají y sacha culantro. Mezcla con limón y sal. | Pon un filete y una parte de la mezcla sobre cada hoja. Dobla para cerrar y pon los paquetes con la unión hacia abajo en una bandeja. | Hornea entre 15 y 22 minutos hasta 63 °C en el centro. Abre un borde con pinzas, alejándote del vapor.
+Si no consigues bijao, usa hoja de plátano apta para cocina. El papel de horno sirve como envoltura, aunque no aporta el mismo aroma.
+
+@ensalada-chonta|Ensalada de chonta|t|a,c|selva|15|4|f|1|Tiras frescas de palmito con tomate, cebolla y limón.
+400 g=chonta o palmito en conserva;2 unidades=tomate;0.5 unidad=cebolla morada;2 unidades=limón;1 cucharada=aceite;4 hojas=lechuga;0.25 cucharadita=sal
+Escurre y enjuaga el palmito y sepáralo en tiras. Lava la lechuga y el tomate. | Corta el tomate en gajos y la cebolla en tiras; enjuaga la cebolla con agua fría para suavizarla. | Bate limón, aceite y sal. Mezcla con palmito, cebolla y tomate y sirve sobre la lechuga.
+Compra palmito de origen controlado y añade el aliño poco antes de servir.
+
+@cecina-frita|Cecina frita|t|a|selva|30|4|f|0|Láminas de cecina amazónica doradas en sartén con yuca cocida y limón.
+450 g=cecina amazónica de cerdo;600 g=yuca apta para consumo;1 cucharada=aceite;2 unidades=limón
+Hierve la yuca pelada en agua limpia de 18 a 25 minutos, hasta que quede tierna. Desecha el agua y retira la fibra central. | Seca la cecina y cocina en sartén firme con una cucharada de aceite a fuego medio. Gira con pinzas largas. | Verifica la cocción indicada en el envase; si era cerdo crudo entero, alcanza 63 °C y reposa tres minutos. | Sirve junto con la yuca caliente y gajos de limón.
+No añadas sal antes de probar la cecina cocida. No se debe confundir con cecina española de vacuno.
+
+@inchicucho|Inchicucho|t|s|selva|30|6|f|1|Guarnición espesa de maní, harina de maíz, palillo y ají charapita.
+160 g=maní pelado;60 g=harina de maíz;400 ml=agua;2 unidades=ají charapita;1 diente=ajo;4 hojas=sacha culantro;0.5 cucharadita=palillo molido;1 cucharada=aceite;0.25 cucharadita=sal
+Licúa el maní con harina y agua fría hasta que quede fino. Pica el ajo y el sacha culantro; manipula el ají con guantes y no te toques la cara. | Sofríe ajo y palillo en aceite a fuego medio durante un minuto. Añade ají, sacha culantro y la mezcla de maní. | Cocina a fuego bajo de 12 a 15 minutos, removiendo con una cuchara larga hasta que espese. Sazona y deja templar.
+Sirve en pequeñas porciones como acompañamiento y avisa que contiene maní y ají.
+
+@picante-cocona|Picante de cocona|t|s|selva|15|6|f|1|Salsa fresca de cocona con ají charapita y sacha culantro.
+3 unidades=cocona madura;3 unidades=ají charapita;0.5 unidad=cebolla morada;4 hojas=sacha culantro;1 unidad=limón;0.25 cucharadita=sal
+Lava la cocona, pela, retira las semillas y corta la pulpa en cubos pequeños. | Pica la cebolla y el sacha culantro. Usa guantes para cortar un ají, agrega primero la mitad y ajusta el picor después. | Mezcla con limón y sal y deja reposar diez minutos en el refrigerador.
+Sirve como acompañamiento de pescado o plátano asado. La cocona ya aporta acidez; ajusta el limón al gusto.
+
+@tallarines-rojos-pollo|Tallarines rojos con pollo|t|a|casera|55|4|m|1|Pasta con presas de pollo en salsa casera de tomate y zanahoria.
+400 g=tallarines;4 unidades=muslo de pollo;500 g=tomate triturado;1 unidad=zanahoria;1 unidad=cebolla;2 dientes=ajo;1 cucharada=pasta de ají panca;1 cucharadita=orégano;2 cucharadas=aceite;0.5 cucharadita=sal
+Dora las presas con una cucharada de aceite en olla firme y resérvalas en un plato para alimento aún crudo. | Con el aceite restante sofríe cebolla, ajo, zanahoria rallada y ají. Añade tomate, orégano y sal. | Devuelve el pollo y cocina tapado a fuego bajo unos 30 minutos, hasta que las presas lleguen a 74 °C. | Cuece los tallarines según el envase, escurre y sírvelos con salsa y una presa por porción.
+Si la salsa espesa antes de que el pollo esté cocido, añade un poco de agua con un cucharón.
+
+@estofado-pollo|Estofado de pollo|t|a|casera|55|4|f|1|Pollo en salsa de tomate con papa, zanahoria y arvejas.
+4 unidades=muslo de pollo;4 unidades=papa;1 unidad=zanahoria;0.75 taza=arvejas;300 g=tomate triturado;1 unidad=cebolla;2 dientes=ajo;300 ml=caldo de pollo;1 cucharada=aceite;1 hoja=laurel;0.5 cucharadita=sal
+Dora el pollo con aceite en olla firme. Retíralo y sofríe cebolla y ajo. | Agrega tomate, caldo, laurel, sal y devuelve el pollo. Tapa y cocina suavemente 15 minutos. | Incorpora papa en trozos y zanahoria, cocina otros 15 minutos y añade arvejas cinco minutos antes de apagar. | Comprueba 74 °C en el pollo y que la papa esté tierna. Retira el laurel y sirve.
+Corta las papas en trozos medianos y evita agitar la olla para que no se deshagan.
+
+@pollo-guisado|Pollo guisado|t|a|casera|45|4|f|1|Pollo al ají amarillo con pimiento, cebolla y un caldo corto de orégano.
+650 g=pollo en trozos;1 unidad=cebolla;1 unidad=pimiento rojo;2 dientes=ajo;2 cucharadas=pasta de ají amarillo;300 ml=caldo de pollo;1 cucharadita=orégano;1 cucharada=aceite;0.5 cucharadita=sal
+Pica la cebolla, el pimiento y el ajo antes de manipular el pollo. Dora los trozos en aceite con olla estable. | Retira los trozos y sofríe las verduras y ají cinco minutos. Agrega caldo, orégano y sal. | Devuelve el pollo y deja hervir suavemente 22 a 28 minutos hasta 74 °C en el centro. Destapa al final si la salsa pide reducirse. | Deja reposar cinco minutos con la hornilla apagada.
+Sirve con arroz cocido o sancocha yuca apta para consumo hasta que esté completamente tierna.
+
+@bistec-encebollado|Bistec encebollado|t|a|casera|30|4|f|0|Bistecs delgados con cebolla al vinagre y tomate cocido brevemente.
+4 unidades=bistec de res;2 unidades=cebolla morada;2 unidades=tomate;2 dientes=ajo;2 cucharadas=vinagre de vino;2 cucharadas=aceite;0.5 cucharadita=sal;0.25 cucharadita=pimienta
+Corta cebollas y tomates en gajos y pica el ajo. Seca y sazona los bistecs. | Cocina los bistecs con la mitad del aceite en sartén firme, por tandas, hasta 63 °C. Retira y deja reposar tres minutos. | Sofríe cebolla y ajo en el aceite restante, añade tomate y vinagre y cocina tres minutos. | Cubre la carne con la cebolla y su jugo justo antes de servir.
+La cebolla debe quedar firme y no cruda. Escucha el salteado y cuenta los minutos sin inclinarte sobre el vapor.
+
+@arroz-chaufa|Arroz chaufa peruano|t|a|casera|30|4|m|1|Arroz salteado de tradición chifa con pollo, huevo, jengibre y cebolla china.
+3 tazas=arroz cocido;300 g=pechuga de pollo;3 unidades=huevo;4 ramas=cebolla china;1 cucharadita=jengibre rallado;2 cucharadas=sillao;2 cucharadas=aceite;1 cucharadita=aceite de sésamo
+Bate los huevos y cuájalos a 71 °C con una cucharadita de aceite. Retira y trocea con espátula. | Seca el pollo en cubos y saltéalo en tandas con el aceite restante hasta 74 °C. Añade jengibre y la parte blanca de la cebolla picada. | Incorpora arroz, sillao y huevo. Mezcla sin comprimir y calienta todo a 74 °C si el arroz era sobrante. | Apaga y añade aceite de sésamo y la parte verde de la cebolla.
+Deja el arroz bien escurrido y frío si lo cocinaste antes. No lo dejes templado a temperatura ambiente durante horas.
+
+@locro-zapallo|Locro de zapallo|t|a,c|casera|45|4|f|1|Guiso cremoso de zapallo con papa, choclo, habas y queso fresco.
+700 g=zapallo;300 g=papa;1 taza=choclo;0.75 taza=habas tiernas;1 unidad=cebolla;2 dientes=ajo;1 cucharada=pasta de ají amarillo;120 g=queso fresco;120 ml=leche evaporada;250 ml=agua;1 cucharada=aceite;0.5 cucharadita=sal
+Sofríe cebolla, ajo y ají en el aceite a fuego medio cinco minutos. | Añade zapallo y papa en cubos, choclo, habas, agua y sal. Tapa y cocina a fuego suave unos 25 minutos. | Aplasta parte del zapallo con el cucharón cuando ceda. Incorpora leche y queso cortado y calienta dos minutos más sin hervir fuerte. | Apaga, reposa brevemente y sirve.
+Usa zapallo ya cortado si la cáscara es dura. Prueba la sal después de incorporar el queso.
+
+@sopa-criolla|Sopa criolla|t|a,c|casera|30|4|f|1|Caldo criollo con carne, fideos finos, leche y huevo.
+280 g=carne de res molida;120 g=fideos cabello de ángel;1 unidad=cebolla;2 dientes=ajo;200 g=tomate triturado;1 cucharada=pasta de ají panca;1.2 L=caldo de res;120 ml=leche evaporada;4 unidades=huevo;1 cucharadita=orégano;1 cucharada=aceite
+Sofríe cebolla, ajo y ají con el aceite y añade la carne. Desmenúzala con la cuchara y cocina hasta 71 °C. | Agrega el tomate y orégano y cocina cinco minutos. Vierte el caldo y lleva a hervor suave. | Agrega los fideos y, cuando estén casi tiernos, rompe los huevos uno a uno en un bol pequeño y pásalos al caldo. Cocina hasta que yemas y claras estén firmes. | Baja el fuego, agrega leche y calienta sin hervor fuerte. Sirve un huevo por plato.
+Romper cada huevo en un bol aparte facilita retirar trozos de cáscara sin hacerlo encima de la olla.
+
+@menestron-peruano|Menestrón peruano|t|a,c|casera|110|6|m|1|Sopa con res, frejoles, pasta y verduras, perfumada con albahaca.
+500 g=res para guiso;1.8 L=agua;250 g=papa;1 unidad=zanahoria;150 g=repollo;1 taza=frejoles cocidos;1 taza=choclo;160 g=pasta corta;50 g=albahaca;1 diente=ajo;1 cucharada=aceite;0.5 cucharadita=sal
+Cocina la res a hervor suave unos 65 minutos, hasta que se pueda atravesar con un tenedor. | Agrega papa y zanahoria en cubos, repollo, choclo y sal. Hierve 12 minutos. | Añade frejoles y pasta y cocina según el tiempo del envase. Licúa albahaca y ajo con aceite y un poco de agua fría. | Añade la mezcla verde, calienta otros dos minutos y deja reposar antes de servir.
+Si vas a guardar porciones, cocina la pasta aparte y añádela al servir para conservar su textura.
+
+@lentejas-guisadas|Lentejas guisadas|t|a,c|casera|45|4|f|1|Lentejas con zanahoria y aderezo criollo de cebolla, tomate y comino.
+280 g=lentejas secas;1.2 L=agua;1 unidad=cebolla;2 dientes=ajo;1 unidad=zanahoria;1 unidad=tomate;1 cucharada=pasta de ají panca;0.5 cucharadita=comino;1 cucharada=aceite;0.5 cucharadita=sal
+Revisa y enjuaga las lentejas en colador. Cocina en agua a hervor suave unos 20 minutos. | Sofríe aparte cebolla, ajo, comino y ají, añade la zanahoria y el tomate en cubos. Cocina cinco minutos. | Incorpora el sofrito y sal a las lentejas y continúa de 12 a 18 minutos hasta que estén blandas sin deshacerse. | Reposa cinco minutos. Si está muy espeso, añade agua caliente a cucharadas.
+Acompaña con arroz o pan. Usa lentejas cocidas sin sal en conserva para acortar el tiempo y enjuágalas antes de cocinar con el aderezo.
+
+@frejoles-arroz|Frejoles con arroz|t|a|casera|105|4|f|1|Frejoles canarios cremosos con aderezo criollo y arroz graneado.
+300 g=frejol canario seco;1.5 L=agua;1 unidad=cebolla;2 dientes=ajo;1 cucharada=pasta de ají amarillo;1 cucharada=aceite;2 tazas=arroz cocido;0.5 cucharadita=comino;0.5 cucharadita=sal
+Remoja los frejoles desde la víspera en la nevera. Desecha el agua de remojo, enjuaga y pon en una olla con agua fresca. | Hierve sin tapar los primeros diez minutos y luego baja el fuego, tapa parcialmente y cocina de 55 a 75 minutos hasta que estén cremosos. | Sofríe cebolla, ajo, ají y comino con aceite. Añade a los frejoles con sal y cocina diez minutos más. | Aplasta una parte con el cucharón y sirve con arroz caliente; si es sobrante, recalienta el arroz a 74 °C.
+El tiempo excluye el remojo. Prueba la textura solo después de cocer completamente los frejoles.
+  </script>
+  <script src="script.js" defer></script>
+  <script src="showcase.js" defer></script>
+  <script src="savi.js" defer></script>
+</body>
+</html>
